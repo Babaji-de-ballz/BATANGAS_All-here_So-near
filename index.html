@@ -11,6 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="video-audio.js" defer></script>
 </head>
 
 <body>
@@ -23,18 +24,22 @@
             <a href="index.html" class="active">Home</a>
             <a href="#postcards">Highlights</a>
             <a href="#routes">Travel Loops</a>
-            <a href="destinations.html" class="nav-cta">All 16 Destinations</a>
+            <a href="destinations.html" class="nav-cta">District 2 Locations</a>
         </nav>
     </header>
 
     <main>
         <section class="hero">
             <div class="hero-bg" aria-hidden="true">
-                <video id="hero-video" class="hero-video" autoplay loop playsinline>
+                <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="metadata">
                     <source src="tourism.mp4" type="video/mp4">
                 </video>
                 <div class="hero-overlay"></div>
             </div>
+            <button class="video-audio-toggle" type="button" aria-label="Unmute video audio" aria-pressed="false">
+                <span class="video-audio-icon" aria-hidden="true">🔇</span>
+                <span class="video-audio-label">Unmute Video</span>
+            </button>
 
             <div class="hero-container">
                 <div>
@@ -45,7 +50,7 @@
                         Taal Lake boardwalks, mountain trails, Laiya &amp; Calatagan beaches, and steaming bowls of Batangas lomi.
                     </p>
                     <div class="cta-group">
-                        <a href="destinations.html" class="btn-primary">Explore All 16 Destinations</a>
+                        <a href="destinations.html" class="btn-primary">Explore District 2</a>
                         <a href="#routes" class="btn-secondary">Plan Your Route</a>
                     </div>
                 </div>
@@ -222,7 +227,7 @@
             </div>
 
             <div class="section-cta">
-                <p>Ready to map out your trip? Browse all 16 featured Batangas landmarks, resorts, adventure parks, and lomi stops with photos and official link slots.</p>
+                <p>Ready to map out your trip? Browse 12 beaches, dive hubs, hiking spots, viewpoints, and local landmarks across Batangas District 2.</p>
                 <a href="destinations.html" class="btn-primary">Open Destinations Directory</a>
             </div>
         </section>
@@ -296,6 +301,23 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        document.querySelectorAll('img').forEach((image) => {
+            const showFallback = () => {
+                image.hidden = true;
+                const fallback = image.parentElement;
+                fallback.classList.add('image-fallback');
+                fallback.dataset.fallback = image.alt || 'Batangas destination';
+            };
+
+            if (image.complete && image.naturalWidth === 0) {
+                showFallback();
+            } else {
+                image.addEventListener('error', showFallback);
+            }
+        });
+    </script>
 
 </body>
 
