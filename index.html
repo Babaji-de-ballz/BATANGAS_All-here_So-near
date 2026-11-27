@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit Batangas — All Here. So Near.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand-lockup">
+            <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
+        </a>
+        <nav aria-label="Primary navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="#postcards">Highlights</a>
+            <a href="#routes">Travel Loops</a>
+            <a href="destinations.html" class="nav-cta">All 16 Destinations</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg" aria-hidden="true">
+                <video id="hero-video" class="hero-video" autoplay loop playsinline>
+                    <source src="tourism.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-container">
+                <div>
+                    <span class="postmark-badge">PROVINCE OF BATANGAS • CALABARZON, PH</span>
+                    <h1>All Here. <span class="highlight">So Near.</span></h1>
+                    <p>
+                        Just two hours south of Manila—discover centuries-old heritage churches, hilltop shrines,
+                        Taal Lake boardwalks, mountain trails, Laiya &amp; Calatagan beaches, and steaming bowls of Batangas lomi.
+                    </p>
+                    <div class="cta-group">
+                        <a href="destinations.html" class="btn-primary">Explore All 16 Destinations</a>
+                        <a href="#routes" class="btn-secondary">Plan Your Route</a>
+                    </div>
+                </div>
+
+                <!-- 4-Stamp Collage linking to Batangas tourism categories -->
+                <div class="stamp-collage">
+                    <a href="destinations.html#heritage" class="stamp-card">
+                        <div class="stamp-inner">
+                            <div class="stamp-art">
+                                <img src="images/Taal_Basilica.jpg" alt="Taal Minor Basilica in Batangas">
+                            </div>
+                            <div>
+                                <div class="stamp-meta"><span>01 • HERITAGE</span><span>TAAL</span></div>
+                                <div class="stamp-title">Basilica &amp; Ruins</div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="destinations.html#shrines" class="stamp-card">
+                        <div class="stamp-inner">
+                            <div class="stamp-art">
+                                <img src="images/Montemaria_shrine.jpg" alt="Montemaria Shrine in Batangas City">
+                            </div>
+                            <div>
+                                <div class="stamp-meta"><span>02 • PILGRIMAGE</span><span>SHRINES</span></div>
+                                <div class="stamp-title">Sacred Landmarks</div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="destinations.html#nature" class="stamp-card">
+                        <div class="stamp-inner">
+                            <div class="stamp-art">
+                                <img src="images/Mt-gulugod-baboy.jpg" alt="Mt. Gulugod Baboy coastal views in Mabini">
+                            </div>
+                            <div>
+                                <div class="stamp-meta"><span>03 • OUTDOORS</span><span>COAST &amp; PEAKS</span></div>
+                                <div class="stamp-title">Trails &amp; Resorts</div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="destinations.html#food" class="stamp-card">
+                        <div class="stamp-inner">
+                            <div class="stamp-art">
+                                <img src="images/esteban_lomi.jpg" alt="Bowl of authentic Batangas lomi">
+                            </div>
+                            <div>
+                                <div class="stamp-meta"><span>04 • CULINARY</span><span>LOCAL EATS</span></div>
+                                <div class="stamp-title">Lomi &amp; Cafés</div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flat-Vector Landscape Divider (Taal Volcano, Rolling Hills, Sea & Waves) -->
+        <div class="vector-shoreline" aria-hidden="true">
+            <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+                <!-- Warm Orange & Gold Horizon Hills -->
+                <path fill="#ffb703" d="M0,150 Q240,80 520,145 T1080,120 T1440,140 L1440,240 L0,240 Z" />
+                <path fill="#ff6b00" d="M0,165 Q360,115 720,165 T1440,135 L1440,240 L0,240 Z" />
+                <!-- Taal Volcano Silhouette -->
+                <path fill="#008751" d="M350,185 L435,95 L465,105 L495,95 L585,185 Z" />
+                <path fill="#00a86b" d="M620,185 Q840,125 1060,185 Z" />
+                <!-- Lagoon Cyan & Cobalt Blue Water -->
+                <rect x="0" y="180" width="1440" height="35" fill="#00a8e8" />
+                <rect x="0" y="210" width="1440" height="30" fill="#0047ab" />
+            </svg>
+        </div>
+
+        <!-- Horizontal Clickable Air Mail Postcard Section -->
+        <section id="postcards" class="destinations-section">
+            <div class="section-header">
+                <div>
+                    <h2>Postcards Across Batangas</h2>
+                </div>
+                <span class="section-subtitle">HERITAGE • SHRINES • BEACHES • LOMI</span>
+            </div>
+
+            <div class="postcard-grid">
+                <a href="destinations.html#heritage" class="airmail-postcard">
+                    <div class="postcard-body">
+                        <div class="postcard-media">
+                            <img src="images/Caysasay_Ruins.jpg" alt="Historic Caysasay Ruins in Batangas" loading="lazy">
+                        </div>
+                        <div class="postcard-content">
+                            <div>
+                                <div class="postcard-top">
+                                    <span class="airmail-tag">AIR MAIL • HERITAGE</span>
+                                    <span class="postcard-place">📍 Taal &amp; Lemery</span>
+                                </div>
+                                <h3>Taal Basilica, Agoncillo House &amp; Caysasay</h3>
+                                <p>Stroll past 19th-century ancestral mansions, explore Caysasay’s coral-stone ruins,
+                                    and stand inside Asia’s largest Catholic church.</p>
+                            </div>
+                            <div class="postcard-footer">
+                                <span>HERITAGE CORRIDOR</span>
+                                <span class="postcard-link">View Heritage Spots →</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="destinations.html#shrines" class="airmail-postcard">
+                    <div class="postcard-body">
+                        <div class="postcard-media">
+                            <img src="images/Simbahang_bato.jpg" alt="Simbahang Bato natural stone chapel in Laurel, Batangas" loading="lazy">
+                        </div>
+                        <div class="postcard-content">
+                            <div>
+                                <div class="postcard-top">
+                                    <span class="airmail-tag">AIR MAIL • PILGRIMAGE</span>
+                                    <span class="postcard-place">📍 Batangas City, Santo Tomas &amp; Laurel</span>
+                                </div>
+                                <h3>Montemaria, Padre Pio &amp; Simbahang Bato</h3>
+                                <p>Visit towering seaside monuments, serene bamboo-arched pilgrimage grounds, and a
+                                    natural stone cave chapel in Laurel.</p>
+                            </div>
+                            <div class="postcard-footer">
+                                <span>FAITH &amp; REFLECTION</span>
+                                <span class="postcard-link">View Shrines →</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="destinations.html#nature" class="airmail-postcard">
+                    <div class="postcard-body">
+                        <div class="postcard-media">
+                            <img src="images/Acuatico_resort.jpg" alt="Acuatico Beach Resort in Laiya, San Juan, Batangas" loading="lazy">
+                        </div>
+                        <div class="postcard-content">
+                            <div>
+                                <div class="postcard-top">
+                                    <span class="airmail-tag">AIR MAIL • NATURE &amp; PLAY</span>
+                                    <span class="postcard-place">📍 San Nicolas, Mabini, Calatagan &amp; San Juan</span>
+                                </div>
+                                <h3>Lakeside Walks, Summits &amp; Coastal Resorts</h3>
+                                <p>Walk San Nicolas Baywalk, hike Mt. Gulugod Baboy, wakeboard at Lago de Oro, or enjoy
+                                    Acuatico and Batangas adventure parks.</p>
+                            </div>
+                            <div class="postcard-footer">
+                                <span>LAKE TO SEA</span>
+                                <span class="postcard-link">View Coast &amp; Parks →</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="destinations.html#food" class="airmail-postcard">
+                    <div class="postcard-body">
+                        <div class="postcard-media">
+                            <img src="images/Kapet_balay.jpg" alt="Kape't Balay café in Calaca, Batangas" loading="lazy">
+                        </div>
+                        <div class="postcard-content">
+                            <div>
+                                <div class="postcard-top">
+                                    <span class="airmail-tag">AIR MAIL • CULINARY</span>
+                                    <span class="postcard-place">📍 Calaca, Taal &amp; Across Batangas</span>
+                                </div>
+                                <h3>Kape’t Balay, Esteban’s &amp; AA’s Lomi</h3>
+                                <p>Fuel every road trip with cozy café pours in Calaca and thick, savory Batangas lomi
+                                    loaded with toppings at iconic lomi houses.</p>
+                            </div>
+                            <div class="postcard-footer">
+                                <span>LOCAL COMFORT</span>
+                                <span class="postcard-link">View Food Spots →</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="section-cta">
+                <p>Ready to map out your trip? Browse all 16 featured Batangas landmarks, resorts, adventure parks, and lomi stops with photos and official link slots.</p>
+                <a href="destinations.html" class="btn-primary">Open Destinations Directory</a>
+            </div>
+        </section>
+
+        <!-- Suggested Batangas Day-Trip Loops -->
+        <section id="routes" class="routes-section">
+            <div class="routes-header">
+                <h2>Suggested Day-Trip Loops</h2>
+                <p>Group nearby towns for an effortless weekend drive from Metro Manila via SLEX and STAR Tollway.</p>
+            </div>
+
+            <div class="routes-grid">
+                <article class="route-card route-card--heritage">
+                    <div>
+                        <span class="route-badge">Loop 01 • West Batangas</span>
+                        <h3>Taal Lake &amp; Heritage Trail</h3>
+                        <p>Pair Spanish-era architecture and lakeside views in Taal, San Nicolas, and Lemery with a classic lomi stop.</p>
+                    </div>
+                    <ul class="route-stops">
+                        <li>Taal Minor Basilica</li>
+                        <li>Felipe Agoncillo House</li>
+                        <li>Caysasay Ruins</li>
+                        <li>San Nicolas Baywalk</li>
+                        <li>Fantasy World</li>
+                        <li>Esteban’s Lomi</li>
+                    </ul>
+                </article>
+
+                <article class="route-card route-card--coast">
+                    <div>
+                        <span class="route-badge">Loop 02 • Coast &amp; Peaks</span>
+                        <h3>Mountains, Bays &amp; Beach Resorts</h3>
+                        <p>Start with a sunrise hike in Mabini, wakeboard in Calatagan, or spend the afternoon along Laiya’s white-sand coast.</p>
+                    </div>
+                    <ul class="route-stops">
+                        <li>Mt. Gulugod Baboy</li>
+                        <li>Lago de Oro Calatagan</li>
+                        <li>Acuatico Beach Resort</li>
+                        <li>Laiya Adventure Park</li>
+                        <li>Montemaria Shrine</li>
+                    </ul>
+                </article>
+
+                <article class="route-card route-card--food">
+                    <div>
+                        <span class="route-badge">Loop 03 • Inland &amp; Cravings</span>
+                        <h3>Shrines, Family Parks &amp; Comfort Food</h3>
+                        <p>Combine peaceful pilgrimage visits and family attractions with Batangas café culture and overloaded lomi bowls.</p>
+                    </div>
+                    <ul class="route-stops">
+                        <li>Padre Pio Shrine</li>
+                        <li>Simbahang Bato</li>
+                        <li>Fiesta Adventure Park</li>
+                        <li>Kape’t Balay</li>
+                        <li>AA’s Lomi</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">BATANGAS <span>ALA EH!</span> — Tourism Guide</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">All Destinations</a>
+                <a href="destinations.html#heritage">Heritage</a>
+                <a href="destinations.html#nature">Nature &amp; Resorts</a>
+                <a href="destinations.html#food">Lomi &amp; Coffee</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
