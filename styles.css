@@ -40,6 +40,40 @@ body {
     overflow-x: hidden;
 }
 
+.skip-link {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 1000;
+    padding: 0.65rem 1rem;
+    border-radius: 6px;
+    background: var(--paper-white);
+    color: var(--ink-navy);
+    font-weight: 700;
+    transform: translateY(-180%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.image-fallback {
+    display: grid;
+    place-items: center;
+    min-height: 180px;
+    background: linear-gradient(135deg, rgba(0, 168, 232, 0.18), rgba(255, 183, 3, 0.24)), #e2e8f0;
+    color: var(--ink-muted);
+    text-align: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.image-fallback::after {
+    content: attr(data-fallback);
+    max-width: 80%;
+    line-height: 1.4;
+}
+
 /* Navigation */
 header {
     display: flex;
@@ -131,6 +165,37 @@ nav a.active {
             rgba(246, 248, 249, 0.9) 0%,
             rgba(246, 248, 249, 0.75) 55%,
             rgba(246, 248, 249, 0.45) 100%);
+}
+
+.video-audio-toggle {
+    position: absolute;
+    top: 1rem;
+    right: 6%;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--batangas-blue);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--batangas-blue);
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(10, 37, 64, 0.12);
+    transition: transform 0.2s, background 0.2s;
+}
+
+.video-audio-toggle:hover {
+    transform: translateY(-1px);
+    background: #fff;
+}
+
+.video-audio-toggle:focus-visible {
+    outline: 3px solid var(--sun-gold);
+    outline-offset: 3px;
 }
 
 .hero-container {
@@ -1173,6 +1238,17 @@ nav a.active {
 }
 
 @media (max-width: 640px) {
+    .hero-container {
+        padding-top: 4.5rem;
+    }
+
+    .video-audio-toggle {
+        top: 0.75rem;
+        right: 4%;
+        padding: 0.45rem 0.75rem;
+        font-size: 0.75rem;
+    }
+
     .postcard-body,
     .destination-inner,
     .modal-inner {
@@ -1188,4 +1264,79 @@ nav a.active {
     .modal-info {
         padding-right: 0;
     }
+}
+
+.destination-card--coastal {
+    --card-stripe: var(--lagoon-cyan);
+    --tag-color: var(--batangas-blue);
+}
+
+.destination-card--hiking {
+    --card-stripe: var(--taal-emerald);
+    --tag-color: var(--taal-emerald);
+}
+
+.destination-card--landmarks {
+    --card-stripe: var(--terracotta);
+    --tag-color: var(--terracotta);
+}
+
+#cat-all:checked ~ .page-hero label[for="cat-all"],
+#cat-coastal:checked ~ .page-hero label[for="cat-coastal"],
+#cat-hiking:checked ~ .page-hero label[for="cat-hiking"],
+#cat-landmarks:checked ~ .page-hero label[for="cat-landmarks"] {
+    background: var(--batangas-blue);
+    color: #fff;
+}
+
+.district-media-placeholder,
+.district-modal-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 225px;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(circle at 82% 18%, rgba(255, 183, 3, 0.78) 0 7%, transparent 7.5%),
+        linear-gradient(150deg, rgba(0, 168, 232, 0.9), rgba(0, 71, 171, 0.95) 58%, var(--taal-emerald));
+    color: #fff;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.25rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.district-media-placeholder::before,
+.district-modal-placeholder::before {
+    content: "";
+    position: absolute;
+    width: 55%;
+    height: 30%;
+    bottom: 18%;
+    border-radius: 50%;
+    border: 10px solid rgba(255, 255, 255, 0.28);
+    border-top: 0;
+}
+
+.destination-card--hiking .district-media-placeholder {
+    background: linear-gradient(150deg, #ffb703, #008751 68%, #0047ab);
+}
+
+.destination-card--landmarks .district-media-placeholder {
+    background: linear-gradient(150deg, #9e472a, #ff6b00 58%, #0047ab);
+}
+
+.district-modal-placeholder {
+    min-height: 280px;
+    border-radius: 8px;
+}
+
+.district-modal-placeholder span,
+.district-media-placeholder {
+    position: relative;
+    z-index: 1;
+}
+
+body.modal-open {
+    overflow: hidden;
 }
