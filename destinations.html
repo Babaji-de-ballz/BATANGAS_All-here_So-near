@@ -4,8 +4,6 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0047ab" />
-    <meta name="description" content="Explore 12 beaches, trails, viewpoints, and landmarks in Batangas District 2." />
     <title>Destinations — Visit Batangas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,8 +15,6 @@
 
 <body>
 
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-
     <header>
         <a href="index.html" class="brand-lockup">
             <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
@@ -27,30 +23,34 @@
             <a href="index.html">Home</a>
             <a href="index.html#postcards">Highlights</a>
             <a href="index.html#routes">Travel Loops</a>
-            <a href="destinations.html" class="nav-cta active">District 2 Locations</a>
+            <a href="destinations.html" class="nav-cta active">All 16 Destinations</a>
         </nav>
     </header>
 
-    <main id="main-content">
+    <main>
         <!-- Pure CSS radio controls for filtering without JavaScript -->
         <input type="radio" name="category-filter" id="cat-all" class="filter-radio" checked>
-        <input type="radio" name="category-filter" id="cat-coastal" class="filter-radio">
-        <input type="radio" name="category-filter" id="cat-hiking" class="filter-radio">
-        <input type="radio" name="category-filter" id="cat-landmarks" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-heritage" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-shrines" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-nature" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-adventure" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-food" class="filter-radio">
 
         <section class="page-hero">
-            <span class="postmark-badge">DISTRICT 2 DIRECTORY • 11 LOCATIONS</span>
-            <h1>Explore <span class="highlight">District 2</span></h1>
+            <span class="postmark-badge">DESTINATION DIRECTORY • 16 SPOTS TO VISIT</span>
+            <h1>Explore <span class="highlight">Batangas</span></h1>
             <p class="page-hero-lead">
-                Explore the beaches, dive hubs, hiking spots, and local landmarks of Mabini, Tingloy, San Pascual,
-                and Bauan.
+                Click any postcard photo or title for a closer view, or filter by category below. Website and social
+                media link slots are ready on each destination card.
             </p>
 
             <div class="filter-bar" aria-label="Filter destinations by category">
-                <label for="cat-all" class="filter-btn">All Locations (11)</label>
-                <label for="cat-coastal" class="filter-btn">Beaches &amp; Diving (4)</label>
-                <label for="cat-hiking" class="filter-btn">Hiking &amp; Viewpoints (4)</label>
-                <label for="cat-landmarks" class="filter-btn">Landmarks &amp; Nature (3)</label>
+                <label for="cat-all" class="filter-btn">All Spots (16)</label>
+                <label for="cat-heritage" class="filter-btn">Heritage &amp; Ruins (3)</label>
+                <label for="cat-shrines" class="filter-btn">Shrines &amp; Faith (3)</label>
+                <label for="cat-nature" class="filter-btn">Nature &amp; Resorts (4)</label>
+                <label for="cat-adventure" class="filter-btn">Parks &amp; Adventure (3)</label>
+                <label for="cat-food" class="filter-btn">Lomi &amp; Cafés (3)</label>
             </div>
         </section>
 
@@ -68,8 +68,8 @@
 
         <section id="directory" class="directory-section">
             <div class="directory-meta">
-                <span class="directory-count" id="directory-count" aria-live="polite">11 DESTINATIONS • CLICK CARD FOR DETAIL VIEW</span>
-                <span class="section-subtitle">MABINI • TINGLOY • SAN PASCUAL • BAUAN</span>
+                <span class="directory-count">16 BATANGAS DESTINATIONS • CLICK CARD FOR DETAIL VIEW</span>
+                <span class="section-subtitle">BATANGAS TRAVEL GUIDE • CALABARZON</span>
             </div>
 
             <!-- Category 1: Heritage & Ruins -->
@@ -976,189 +976,10 @@
                 <a href="index.html">Home</a>
                 <a href="index.html#postcards">Highlights</a>
                 <a href="index.html#routes">Travel Loops</a>
-                <a href="destinations.html">All District 2 Locations</a>
+                <a href="destinations.html">All 16 Destinations</a>
             </div>
         </div>
     </footer>
-
-    <script>
-        (() => {
-            const locations = [
-                { id: 1, name: 'Masasa Beach', category: 'coastal', label: 'Beaches & Diving', location: 'Maricaban Island, Tingloy', description: 'A laid-back island beach with white sand, beachfront huts, and clear turquoise waters for swimming and snorkeling.', highlights: 'Swimming, snorkeling, and overnight island stays.', image: 'images/masasa-beach.jpg' },
-                { id: 2, name: 'Sombrero Island', category: 'coastal', label: 'Beaches & Diving', location: 'Tingloy and Mabini waters', description: 'A distinctive hat-shaped island popular for island-hopping, swimming, beach lounging, and day trips.', highlights: 'Often paired with nearby beaches and rock formations during boat tours.', image: 'images/sombrero-island.jpg' },
-                { id: 3, name: 'Aiyanar Beach and Dive Resort', category: 'coastal', label: 'Beaches & Diving', location: 'Barangay Bagalangit, Mabini', description: 'A welcoming beachfront and dive resort for travelers seeking a quieter coastal stay along the Mabini peninsula.', highlights: 'Beach, lodging, and marine access.', image: 'images/aiyanar-beach-and-dive-resort.jpg' },
-                { id: 4, name: 'Anilao Bo Hotel & Beach Resort', category: 'coastal', label: 'Beaches & Diving', location: 'Anilao diving corridor, Mabini', description: 'A convenient beachfront base in Mabini’s diving hub with accommodation and dive-center services.', highlights: 'Scuba diving access and local boat trips.', image: 'images/anilao-bo-hotel.jpg' },
-                { id: 5, name: 'Mount Gulugod Baboy', category: 'hiking', label: 'Hiking & Viewpoints', location: 'Mabini', description: 'A beginner-friendly coastal hike with rolling grassy ridges and wide views of Balayan Bay and nearby islands.', highlights: 'Day hikes, sunrise and sunset views, and camping.', image: 'images/mount-gulugod-baboy.jpg' },
-                { id: 6, name: 'Mag-Asawang Bato', category: 'hiking', label: 'Hiking & Viewpoints', location: 'Rugged coastal terrain, Tingloy', description: 'A dramatic pair of rock formations that provides a rugged, highly photogenic stop during Tingloy exploration.', highlights: 'Sightseeing and photography.', image: 'images/mag-asawang-bato.jpg' },
-                { id: 7, name: 'Kalumala Heights Bauan', category: 'hiking', label: 'Hiking & Viewpoints', location: 'Kalumala Heights Road, Bauan', description: 'An elevated vantage point with open views and a breezy, peaceful hilltop atmosphere away from busy resorts.', highlights: 'Quick sightseeing or a relaxed outing.', image: 'images/kalumala-heights-bauan.jpg' },
-                { id: 8, name: 'Binukbok View Point Resort', category: 'hiking', label: 'Hiking & Viewpoints', location: 'Taal–San Luis Road, Bauan', description: 'A scenic hillside resort that combines elevated viewpoints with leisure facilities and a quiet retreat setting.', highlights: 'Viewpoints and resort amenities.', image: 'images/binukbok-view-point-resort.jpg' },
-                { id: 9, name: 'San Pascual Baylon Parish Church', category: 'landmarks', label: 'Landmarks & Nature', location: 'Poblacion, San Pascual', description: 'A central community and spiritual landmark with a historic stone façade and twin bell towers along the provincial road.', highlights: 'Culture, faith, and easy access while traveling through San Pascual.', image: 'images/san-pascual-baylon-church.jpg' },
-                { id: 10, name: 'Three Sisters Mango Farm', category: 'landmarks', label: 'Landmarks & Nature', location: 'Mataas Na Lupa, San Pascual', description: 'A countryside farm surrounded by mature mango trees, offering a greener break from coastal itineraries.', highlights: 'Agricultural scenery and a peaceful farm setting.', image: 'images/three-sisters-mango-farm.jpg' },
-                { id: 11, name: 'Tramo Trails', category: 'landmarks', label: 'Landmarks & Nature', location: 'Tramo, San Pascual', description: 'A local nature trail suited to outdoor enthusiasts looking for a short walk or an active countryside excursion.', highlights: 'Walking, nature, and light outdoor exploration.', image: 'images/tramo-trails.jpg' }
-            ];
-
-            const categoryNames = {
-                coastal: 'Beaches & Diving',
-                hiking: 'Hiking & Scenic Viewpoints',
-                landmarks: 'Local Landmarks & Nature Spots'
-            };
-
-            document.querySelectorAll('#directory .category-group, .spot-modal').forEach((node) => node.remove());
-
-            const directory = document.querySelector('#directory');
-            Object.entries(categoryNames).forEach(([category, heading]) => {
-                const items = locations.filter((item) => item.category === category);
-                const section = document.createElement('section');
-                section.id = category;
-                section.className = 'category-group';
-                section.dataset.group = category;
-                section.innerHTML = `
-                    <div class="category-heading">
-                        <h2>${heading}</h2>
-                        <span>${items.length} LOCATIONS</span>
-                    </div>
-                    <div class="destination-grid"></div>
-                `;
-
-                const grid = section.querySelector('.destination-grid');
-                items.forEach((item) => {
-                    const stop = String(item.id).padStart(2, '0');
-                    grid.insertAdjacentHTML('beforeend', `
-                        <article id="stop-${stop}" class="destination-card destination-card--${category}">
-                            <div class="destination-inner">
-                                <a href="#modal-${stop}" class="destination-media-link" aria-label="View larger preview of ${item.name}">
-                                    ${item.image
-                                        ? `<img src="${item.image}" alt="${item.name}" loading="lazy">`
-                                        : `<span class="district-media-placeholder">${category === 'coastal' ? 'Waves' : category === 'hiking' ? 'Trails' : 'Batangas'}</span>`}
-                                    <span class="media-zoom-hint">View Details</span>
-                                </a>
-                                <div class="destination-body">
-                                    <div>
-                                        <div class="destination-top">
-                                            <span class="destination-num">STOP #${stop}</span>
-                                            <span class="destination-tag">${item.label}</span>
-                                        </div>
-                                        <a href="#modal-${stop}" class="destination-title-link">
-                                            <h3>${item.name}</h3>
-                                        </a>
-                                        <div class="destination-location">📍 ${item.location}</div>
-                                        <p>${item.description}</p>
-                                    </div>
-                                    <div class="destination-footer">
-                                        <span class="destination-links-label">Travel Highlights</span>
-                                        <p>${item.highlights}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </article>
-                    `);
-
-                    document.querySelector('main').insertAdjacentHTML('beforeend', `
-                        <div id="modal-${stop}" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-${stop}">
-                            <a href="#stop-${stop}" class="modal-backdrop" aria-label="Close detail view"></a>
-                            <div class="modal-card">
-                                <div class="modal-inner">
-                                    <a href="#stop-${stop}" class="modal-close" aria-label="Close">×</a>
-                                    <div class="modal-photo${item.image ? '' : ' district-modal-placeholder'}">
-                                        ${item.image
-                                            ? `<img src="${item.image}" alt="${item.name}">`
-                                            : `<span>${category === 'coastal' ? 'Coastal Escape' : category === 'hiking' ? 'Scenic Viewpoint' : 'Local Landmark'}</span>`}
-                                    </div>
-                                    <div class="modal-info">
-                                        <span class="destination-tag">${item.label} • Stop #${stop}</span>
-                                        <h3 id="modal-title-${stop}">${item.name}</h3>
-                                        <div class="destination-location">📍 ${item.location}</div>
-                                        <p>${item.description}</p>
-                                        <p><strong>Highlights:</strong> ${item.highlights}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    `);
-                });
-
-                directory.appendChild(section);
-            });
-
-            const modalTriggers = document.querySelectorAll('.destination-media-link, .destination-title-link');
-            let returnFocus = null;
-
-            modalTriggers.forEach((trigger) => {
-                trigger.addEventListener('click', () => {
-                    returnFocus = trigger;
-                });
-            });
-
-            document.querySelectorAll('.spot-modal').forEach((modal) => {
-                modal.addEventListener('keydown', (event) => {
-                    if (event.key === 'Escape') {
-                        const stopLink = modal.querySelector('.modal-close');
-                        if (stopLink) {
-                            window.location.hash = stopLink.getAttribute('href');
-                        }
-                    }
-                });
-            });
-
-            window.addEventListener('hashchange', () => {
-                const modal = document.querySelector('.spot-modal:target');
-                document.body.classList.toggle('modal-open', Boolean(modal));
-
-                if (modal) {
-                    modal.setAttribute('tabindex', '-1');
-                    modal.focus();
-                    modal.querySelector('.modal-close')?.focus();
-                } else if (returnFocus) {
-                    returnFocus.focus();
-                }
-            });
-
-            document.querySelectorAll('a[href="#"]').forEach((link) => {
-                link.classList.add('is-placeholder');
-                link.setAttribute('aria-disabled', 'true');
-                link.setAttribute('title', 'Link to be added');
-                link.addEventListener('click', (event) => event.preventDefault());
-            });
-
-            document.querySelectorAll('.destination-media-link img, .modal-photo img').forEach((image) => {
-                const showFallback = () => {
-                    image.hidden = true;
-                    const fallback = image.parentElement;
-                    fallback.classList.add('image-fallback');
-                    fallback.dataset.fallback = image.alt || 'Destination photo';
-                };
-
-                if (image.complete && image.naturalWidth === 0) {
-                    showFallback();
-                } else {
-                    image.addEventListener('error', showFallback);
-                }
-            });
-
-            const directoryCount = document.querySelector('#directory-count');
-            const filterCounts = {
-                'cat-all': '11 DESTINATIONS • CLICK CARD FOR DETAIL VIEW',
-                'cat-coastal': '4 BEACHES & DIVING DESTINATIONS',
-                'cat-hiking': '4 HIKING & SCENIC VIEWPOINTS',
-                'cat-landmarks': '3 LANDMARKS & NATURE SPOTS'
-            };
-
-            document.querySelectorAll('.filter-radio').forEach((radio) => {
-                radio.addEventListener('change', () => {
-                    if (radio.checked && directoryCount) {
-                        directoryCount.textContent = filterCounts[radio.id];
-                    }
-
-                    document.querySelectorAll('.category-group').forEach((group) => {
-                        group.style.display =
-                            radio.checked && radio.id !== 'cat-all' && group.dataset.group !== radio.id.replace('cat-', '')
-                                ? 'none'
-                                : '';
-                    });
-                });
-            });
-        })();
-    </script>
 
 </body>
 
