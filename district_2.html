@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>District 2 Destinations — Visit Batangas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-lockup">
+                <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
+            </a>
+            <nav aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html" class="nav-cta active">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <input type="radio" name="category-filter" id="cat-all" class="filter-radio" checked>
+        <input type="radio" name="category-filter" id="cat-1" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-2" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-3" class="filter-radio">
+
+        <section class="page-hero">
+            <span class="postmark-badge">DISTRICT 2 DIRECTORY • 11 LOCATIONS</span>
+            <h1>Explore <span class="highlight">District 2</span></h1>
+            <p class="page-hero-lead">
+                Explore the beaches, dive hubs, hiking spots, and local landmarks of Mabini, Tingloy, San Pascual,
+                and Bauan.
+            </p>
+
+            <div class="filter-bar" aria-label="Filter District 2 destinations by category">
+                <label for="cat-all" class="filter-btn">All Locations (11)</label>
+                <label for="cat-1" class="filter-btn">Beaches &amp; Diving (4)</label>
+                <label for="cat-2" class="filter-btn">Hiking &amp; Viewpoints (4)</label>
+                <label for="cat-3" class="filter-btn">Landmarks &amp; Nature (3)</label>
+            </div>
+        </section>
+
+        <div class="vector-shoreline vector-shoreline--compact" aria-hidden="true">
+            <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+                <path fill="#ffb703" d="M0,150 Q240,80 520,145 T1080,120 T1440,140 L1440,240 L0,240 Z" />
+                <path fill="#ff6b00" d="M0,165 Q360,115 720,165 T1440,135 L1440,240 L0,240 Z" />
+                <path fill="#008751" d="M350,185 L435,95 L465,105 L495,95 L585,185 Z" />
+                <path fill="#00a86b" d="M620,185 Q840,125 1060,185 Z" />
+                <rect x="0" y="180" width="1440" height="35" fill="#00a8e8" />
+                <path class="shoreline-wave" fill="#0095d1"
+                    d="M-80,198 Q80,188 240,198 T560,198 T880,198 T1200,198 T1520,198 L1520,218 L-80,218 Z" />
+                <rect x="0" y="210" width="1440" height="30" fill="#0047ab" />
+            </svg>
+        </div>
+
+        <section id="directory" class="directory-section">
+            <div class="directory-meta">
+                <span class="directory-count">11 DISTRICT 2 DESTINATIONS • CLICK CARD FOR DETAIL VIEW</span>
+                <span class="section-subtitle">MABINI • TINGLOY • SAN PASCUAL • BAUAN</span>
+            </div>
+
+            <!-- Group 1: Beaches & Diving -->
+            <section id="coastal" class="category-group" data-group="1">
+                <div class="category-heading">
+                    <h2>Beaches &amp; Diving</h2>
+                    <span>04 LOCATIONS • TINGLOY &amp; MABINI</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-01" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-01" class="destination-media-link"
+                                aria-label="View larger preview of Masasa Beach">
+                                <img src="images/masasa-beach.jpg"
+                                    alt="Masasa Beach white sand and turquoise water in Tingloy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #01</span>
+                                        <span class="destination-tag">Beaches &amp; Diving</span>
+                                    </div>
+                                    <a href="#modal-01" class="destination-title-link">
+                                        <h3>Masasa Beach</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Maricaban Island, Tingloy</div>
+                                    <p>A laid-back island beach with white sand, beachfront huts, and clear turquoise
+                                        waters for swimming and snorkeling.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-02" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-02" class="destination-media-link"
+                                aria-label="View larger preview of Sombrero Island">
+                                <img src="images/sombrero-island.jpg"
+                                    alt="Sombrero Island shoreline in Tingloy and Mabini waters">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #02</span>
+                                        <span class="destination-tag">Beaches &amp; Diving</span>
+                                    </div>
+                                    <a href="#modal-02" class="destination-title-link">
+                                        <h3>Sombrero Island</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Tingloy &amp; Mabini Waters</div>
+                                    <p>A distinctive hat-shaped island popular for island-hopping, swimming, beach
+                                        lounging, and day trips.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-03" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-03" class="destination-media-link"
+                                aria-label="View larger preview of Aiyanar Beach and Dive Resort">
+                                <img src="images/aiyanar-beach-and-dive-resort.jpg"
+                                    alt="Aiyanar Beach and Dive Resort in Mabini, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #03</span>
+                                        <span class="destination-tag">Beaches &amp; Diving</span>
+                                    </div>
+                                    <a href="#modal-03" class="destination-title-link">
+                                        <h3>Aiyanar Beach and Dive Resort</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Barangay Bagalangit, Mabini</div>
+                                    <p>A welcoming beachfront and dive resort for travelers seeking a quieter coastal
+                                        stay along the Mabini peninsula.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-04" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-04" class="destination-media-link"
+                                aria-label="View larger preview of Anilao Bo Hotel and Beach Resort">
+                                <img src="images/anilao-bo-hotel.jpg"
+                                    alt="Anilao Bo Hotel and Beach Resort in Mabini, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #04</span>
+                                        <span class="destination-tag">Beaches &amp; Diving</span>
+                                    </div>
+                                    <a href="#modal-04" class="destination-title-link">
+                                        <h3>Anilao Bo Hotel &amp; Beach Resort</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Anilao Diving Corridor, Mabini</div>
+                                    <p>A convenient beachfront base in Mabini’s diving hub with comfortable
+                                        accommodation and dive-center services.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 2: Hiking & Scenic Viewpoints -->
+            <section id="hiking" class="category-group" data-group="2">
+                <div class="category-heading">
+                    <h2>Hiking &amp; Scenic Viewpoints</h2>
+                    <span>04 LOCATIONS • MABINI, TINGLOY &amp; BAUAN</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-05" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-05" class="destination-media-link"
+                                aria-label="View larger preview of Mt. Gulugod Baboy">
+                                <img src="images/Mt-gulugod-baboy.jpg"
+                                    alt="Mt. Gulugod Baboy ridge trail in Mabini, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #05</span>
+                                        <span class="destination-tag">Hiking &amp; Viewpoints</span>
+                                    </div>
+                                    <a href="#modal-05" class="destination-title-link">
+                                        <h3>Mt. Gulugod Baboy</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Anilao, Mabini, Batangas</div>
+                                    <p>A beginner-friendly coastal hike with rolling grassy ridges and wide views of
+                                        Balayan Bay, Batangas Bay, and Sombrero Island.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <a class="ext-link" href="https://campsites.ph/campsite/mt-gulugod-baboy/29"
+                                            target="_blank" rel="noopener noreferrer">🌐 Trail Guide</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-06" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-06" class="destination-media-link"
+                                aria-label="View larger preview of Mag-Asawang Bato">
+                                <img src="images/mag_asawang_bato.jpg"
+                                    alt="Mag-Asawang Bato rock formations in Tingloy, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #06</span>
+                                        <span class="destination-tag">Hiking &amp; Viewpoints</span>
+                                    </div>
+                                    <a href="#modal-06" class="destination-title-link">
+                                        <h3>Mag-Asawang Bato</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Rugged Coastal Terrain, Tingloy</div>
+                                    <p>A dramatic pair of rock formations that provides a rugged, highly photogenic
+                                        stop during Tingloy coastal exploration.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-07" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-07" class="destination-media-link"
+                                aria-label="View larger preview of Kalumala Heights Bauan">
+                                <img src="images/kalumala_heights.jpg"
+                                    alt="Kalumala Heights viewpoint in Bauan, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #07</span>
+                                        <span class="destination-tag">Hiking &amp; Viewpoints</span>
+                                    </div>
+                                    <a href="#modal-07" class="destination-title-link">
+                                        <h3>Kalumala Heights Bauan</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Kalumala Heights Road, Bauan</div>
+                                    <p>An elevated vantage point with open views and a breezy, peaceful hilltop
+                                        atmosphere away from busy resorts.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-08" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-08" class="destination-media-link"
+                                aria-label="View larger preview of Binukbok View Point Resort">
+                                <img src="images/binukbok-view-point-resort.jpg"
+                                    alt="Binukbok View Point Resort in Bauan, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #08</span>
+                                        <span class="destination-tag">Hiking &amp; Viewpoints</span>
+                                    </div>
+                                    <a href="#modal-08" class="destination-title-link">
+                                        <h3>Binukbok View Point Resort</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Taal–San Luis Road, Bauan</div>
+                                    <p>A scenic hillside resort that combines elevated viewpoints with leisure
+                                        facilities and a quiet retreat setting.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 3: Landmarks & Nature -->
+            <section id="landmarks" class="category-group" data-group="3">
+                <div class="category-heading">
+                    <h2>Local Landmarks &amp; Nature Spots</h2>
+                    <span>03 LOCATIONS • SAN PASCUAL</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-09" class="destination-card destination-card--shrines">
+                        <div class="destination-inner">
+                            <a href="#modal-09" class="destination-media-link"
+                                aria-label="View larger preview of San Pascual Baylon Parish Church">
+                                <img src="images/san_pascual_baylon_church.jpg"
+                                    alt="San Pascual Baylon Parish Church in San Pascual, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #09</span>
+                                        <span class="destination-tag">Landmarks &amp; Nature</span>
+                                    </div>
+                                    <a href="#modal-09" class="destination-title-link">
+                                        <h3>San Pascual Baylon Parish Church</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Poblacion, San Pascual</div>
+                                    <p>A central community and spiritual landmark with a historic stone façade and bell
+                                        tower along the provincial road.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-10" class="destination-card destination-card--heritage">
+                        <div class="destination-inner">
+                            <a href="#modal-10" class="destination-media-link"
+                                aria-label="View larger preview of Three Sisters Mango Farm">
+                                <img src="images/three-sisters-farm.jpg"
+                                    alt="Three Sisters Mango Farm in San Pascual, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #10</span>
+                                        <span class="destination-tag">Landmarks &amp; Nature</span>
+                                    </div>
+                                    <a href="#modal-10" class="destination-title-link">
+                                        <h3>Three Sisters Mango Farm</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Mataas Na Lupa, San Pascual</div>
+                                    <p>A countryside farm surrounded by mature mango trees, offering a greener break
+                                        from coastal itineraries.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-11" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-11" class="destination-media-link"
+                                aria-label="View details of Tramo Trails">
+                                <span class="district-media-placeholder">🌿 Tramo Trails</span>
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #11</span>
+                                        <span class="destination-tag">Landmarks &amp; Nature</span>
+                                    </div>
+                                    <a href="#modal-11" class="destination-title-link">
+                                        <h3>Tramo Trails</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Tramo, San Pascual</div>
+                                    <p>A local nature trail suited to outdoor enthusiasts looking for a short walk or
+                                        an active countryside excursion.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐
+                                            Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social
+                                            Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <!-- Pure CSS :target Modals -->
+        <div id="modal-01" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-01">
+            <a href="#stop-01" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-01" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/masasa-beach.jpg"
+                            alt="Masasa Beach white sand and turquoise water in Tingloy"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Beaches &amp; Diving • Stop #01</span>
+                        <h3 id="modal-title-01">Masasa Beach</h3>
+                        <div class="destination-location">📍 Maricaban Island, Tingloy</div>
+                        <p>A laid-back island beach with white sand, beachfront huts, and clear turquoise waters for
+                            swimming, snorkeling, and overnight island stays.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-02" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-02">
+            <a href="#stop-02" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-02" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/sombrero-island.jpg"
+                            alt="Sombrero Island shoreline in Tingloy and Mabini waters"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Beaches &amp; Diving • Stop #02</span>
+                        <h3 id="modal-title-02">Sombrero Island</h3>
+                        <div class="destination-location">📍 Tingloy &amp; Mabini Waters</div>
+                        <p>A distinctive hat-shaped island popular for island-hopping, swimming, beach lounging, and
+                            boat tours paired with nearby reefs.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-03" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-03">
+            <a href="#stop-03" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-03" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/aiyanar-beach-and-dive-resort.jpg"
+                            alt="Aiyanar Beach and Dive Resort in Mabini, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Beaches &amp; Diving • Stop #03</span>
+                        <h3 id="modal-title-03">Aiyanar Beach and Dive Resort</h3>
+                        <div class="destination-location">📍 Barangay Bagalangit, Mabini</div>
+                        <p>A welcoming beachfront and dive resort for travelers seeking a quieter coastal stay along the
+                            Mabini peninsula with marine access.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-04" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-04">
+            <a href="#stop-04" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-04" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/anilao-bo-hotel.jpg"
+                            alt="Anilao Bo Hotel and Beach Resort in Mabini, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Beaches &amp; Diving • Stop #04</span>
+                        <h3 id="modal-title-04">Anilao Bo Hotel &amp; Beach Resort</h3>
+                        <div class="destination-location">📍 Anilao Diving Corridor, Mabini</div>
+                        <p>A convenient beachfront base in Mabini’s diving hub offering scuba diving access, local boat
+                            trips, and coastal lodging.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-05" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-05">
+            <a href="#stop-05" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-05" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Mt-gulugod-baboy.jpg"
+                            alt="Mt. Gulugod Baboy ridge trail in Mabini, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Hiking &amp; Viewpoints • Stop #05</span>
+                        <h3 id="modal-title-05">Mt. Gulugod Baboy</h3>
+                        <div class="destination-location">📍 Anilao, Mabini, Batangas</div>
+                        <p>A beginner-friendly coastal peak overlooking Batangas Bay, Balayan Bay, and Sombrero
+                            Island—favorite for sunrise hikes and ridge camping.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="https://campsites.ph/campsite/mt-gulugod-baboy/29" target="_blank"
+                                rel="noopener noreferrer">🌐 Trail Guide</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-06" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-06">
+            <a href="#stop-06" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-06" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/mag_asawang_bato.jpg"
+                            alt="Mag-Asawang Bato rock formations in Tingloy, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Hiking &amp; Viewpoints • Stop #06</span>
+                        <h3 id="modal-title-06">Mag-Asawang Bato</h3>
+                        <div class="destination-location">📍 Rugged Coastal Terrain, Tingloy</div>
+                        <p>A dramatic pair of rock formations that provides a rugged, highly photogenic sightseeing stop
+                            during Tingloy exploration.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-07" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-07">
+            <a href="#stop-07" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-07" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/kalumala_heights.jpg"
+                            alt="Kalumala Heights viewpoint in Bauan, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Hiking &amp; Viewpoints • Stop #07</span>
+                        <h3 id="modal-title-07">Kalumala Heights Bauan</h3>
+                        <div class="destination-location">📍 Kalumala Heights Road, Bauan</div>
+                        <p>An elevated vantage point with open views and a breezy, peaceful hilltop atmosphere away from
+                            busy resorts.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-08" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-08">
+            <a href="#stop-08" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-08" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/binukbok-view-point-resort.jpg"
+                            alt="Binukbok View Point Resort in Bauan, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Hiking &amp; Viewpoints • Stop #08</span>
+                        <h3 id="modal-title-08">Binukbok View Point Resort</h3>
+                        <div class="destination-location">📍 Taal–San Luis Road, Bauan</div>
+                        <p>A scenic hillside resort that combines elevated viewpoints with leisure facilities and a
+                            quiet retreat setting.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-09" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-09">
+            <a href="#stop-09" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-09" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/san_pascual_baylon_church.jpg"
+                            alt="San Pascual Baylon Parish Church in San Pascual, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Landmarks &amp; Nature • Stop #09</span>
+                        <h3 id="modal-title-09">San Pascual Baylon Parish Church</h3>
+                        <div class="destination-location">📍 Poblacion, San Pascual</div>
+                        <p>A central community and spiritual landmark with a historic stone façade and twin bell towers
+                            along the provincial road.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-10" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-10">
+            <a href="#stop-10" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-10" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/three-sisters-farm.jpg"
+                            alt="Three Sisters Mango Farm in San Pascual, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Landmarks &amp; Nature • Stop #10</span>
+                        <h3 id="modal-title-10">Three Sisters Mango Farm</h3>
+                        <div class="destination-location">📍 Mataas Na Lupa, San Pascual</div>
+                        <p>A countryside farm surrounded by mature mango trees, offering agricultural scenery and a
+                            peaceful break from coastal itineraries.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-11" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-11">
+            <a href="#stop-11" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-11" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo district-modal-placeholder"><span>🌿 Countryside Trail</span></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Landmarks &amp; Nature • Stop #11</span>
+                        <h3 id="modal-title-11">Tramo Trails</h3>
+                        <div class="destination-location">📍 Tramo, San Pascual</div>
+                        <p>A local nature trail suited to outdoor enthusiasts looking for a short walk or an active
+                            countryside excursion.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">BATANGAS <span>ALA EH!</span> — Tourism Guide</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Back to category filters">↑ Filters</a>
+
+</body>
+
+</html>

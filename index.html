@@ -15,16 +15,19 @@
 
 <body>
 
-    <header>
-        <a href="index.html" class="brand-lockup">
-            <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
-        </a>
-        <nav aria-label="Primary navigation">
-            <a href="index.html" class="active">Home</a>
-            <a href="#postcards">Highlights</a>
-            <a href="#routes">Travel Loops</a>
-            <a href="destinations.html" class="nav-cta">All 16 Destinations</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-lockup">
+                <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
+            </a>
+            <nav aria-label="Primary navigation">
+                <a href="index.html" class="active">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -38,64 +41,67 @@
 
             <div class="hero-container">
                 <div>
-                    <span class="postmark-badge">PROVINCE OF BATANGAS • CALABARZON, PH</span>
+                    <span class="postmark-badge">PROVINCE OF BATANGAS • DISTRICTS 1 TO 4</span>
                     <h1>All Here. <span class="highlight">So Near.</span></h1>
                     <p>
-                        Just two hours south of Manila—discover centuries-old heritage churches, hilltop shrines,
-                        Taal Lake boardwalks, mountain trails, Laiya &amp; Calatagan beaches, and steaming bowls of Batangas lomi.
+                        Just two hours south of Manila—explore Batangas district by district: heritage towns in
+                        District 1, dive coves and peaks in District 2, lakeside shrines in District 3, and Laiya
+                        resorts and lomi stops in District 4.
                     </p>
                     <div class="cta-group">
-                        <a href="destinations.html" class="btn-primary">Explore All 16 Destinations</a>
+                        <a href="#postcards" class="btn-primary">Explore Districts 1–4</a>
                         <a href="#routes" class="btn-secondary">Plan Your Route</a>
                     </div>
                 </div>
 
-                <!-- 4-Stamp Collage linking to Batangas tourism categories -->
+                <!-- 4-Stamp Collage linking directly to Districts 1 to 4 -->
                 <div class="stamp-collage">
-                    <a href="destinations.html#heritage" class="stamp-card">
+                    <a href="district_1.html" class="stamp-card">
                         <div class="stamp-inner">
                             <div class="stamp-art">
-                                <img src="images/Taal_Basilica.jpg" alt="Taal Minor Basilica in Batangas">
+                                <img src="images/Taal_Basilica.jpg" alt="Taal Minor Basilica in District 1, Batangas">
                             </div>
                             <div>
-                                <div class="stamp-meta"><span>01 • HERITAGE</span><span>TAAL</span></div>
-                                <div class="stamp-title">Basilica &amp; Ruins</div>
+                                <div class="stamp-meta"><span>01 • DISTRICT 1</span><span>WEST</span></div>
+                                <div class="stamp-title">Taal &amp; Calatagan</div>
                             </div>
                         </div>
                     </a>
 
-                    <a href="destinations.html#shrines" class="stamp-card">
+                    <a href="district_2.html" class="stamp-card">
                         <div class="stamp-inner">
                             <div class="stamp-art">
-                                <img src="images/Montemaria_shrine.jpg" alt="Montemaria Shrine in Batangas City">
+                                <img src="images/masasa-beach.jpg" alt="Masasa Beach in Tingloy, District 2, Batangas">
                             </div>
                             <div>
-                                <div class="stamp-meta"><span>02 • PILGRIMAGE</span><span>SHRINES</span></div>
-                                <div class="stamp-title">Sacred Landmarks</div>
+                                <div class="stamp-meta"><span>02 • DISTRICT 2</span><span>SOUTH</span></div>
+                                <div class="stamp-title">Mabini &amp; Tingloy</div>
                             </div>
                         </div>
                     </a>
 
-                    <a href="destinations.html#nature" class="stamp-card">
+                    <a href="district_3.html" class="stamp-card">
                         <div class="stamp-inner">
                             <div class="stamp-art">
-                                <img src="images/Mt-gulugod-baboy.jpg" alt="Mt. Gulugod Baboy coastal views in Mabini">
+                                <img src="images/San-Nicholas_baywalk.jpg"
+                                    alt="San Nicolas Baywalk in District 3, Batangas">
                             </div>
                             <div>
-                                <div class="stamp-meta"><span>03 • OUTDOORS</span><span>COAST &amp; PEAKS</span></div>
-                                <div class="stamp-title">Trails &amp; Resorts</div>
+                                <div class="stamp-meta"><span>03 • DISTRICT 3</span><span>NORTH</span></div>
+                                <div class="stamp-title">Taal Lake &amp; Shrines</div>
                             </div>
                         </div>
                     </a>
 
-                    <a href="destinations.html#food" class="stamp-card">
+                    <a href="district_4.html" class="stamp-card">
                         <div class="stamp-inner">
                             <div class="stamp-art">
-                                <img src="images/esteban_lomi.jpg" alt="Bowl of authentic Batangas lomi">
+                                <img src="images/Acuatico_resort.jpg"
+                                    alt="Acuatico Beach Resort in Laiya, District 4, Batangas">
                             </div>
                             <div>
-                                <div class="stamp-meta"><span>04 • CULINARY</span><span>LOCAL EATS</span></div>
-                                <div class="stamp-title">Lomi &amp; Cafés</div>
+                                <div class="stamp-meta"><span>04 • DISTRICT 4</span><span>EAST</span></div>
+                                <div class="stamp-title">Laiya &amp; Lipa</div>
                             </div>
                         </div>
                     </a>
@@ -114,107 +120,113 @@
                 <path fill="#00a86b" d="M620,185 Q840,125 1060,185 Z" />
                 <!-- Lagoon Cyan & Cobalt Blue Water -->
                 <rect x="0" y="180" width="1440" height="35" fill="#00a8e8" />
+                <path class="shoreline-wave" fill="#0095d1"
+                    d="M-80,198 Q80,188 240,198 T560,198 T880,198 T1200,198 T1520,198 L1520,218 L-80,218 Z" />
                 <rect x="0" y="210" width="1440" height="30" fill="#0047ab" />
             </svg>
         </div>
 
-        <!-- Horizontal Clickable Air Mail Postcard Section -->
+        <!-- Horizontal Clickable Air Mail District Postcard Section -->
         <section id="postcards" class="destinations-section">
             <div class="section-header">
                 <div>
-                    <h2>Postcards Across Batangas</h2>
+                    <h2>Explore Batangas by District</h2>
                 </div>
-                <span class="section-subtitle">HERITAGE • SHRINES • BEACHES • LOMI</span>
+                <span class="section-subtitle">DISTRICT 1 • DISTRICT 2 • DISTRICT 3 • DISTRICT 4</span>
             </div>
 
             <div class="postcard-grid">
-                <a href="destinations.html#heritage" class="airmail-postcard">
+                <a href="district_1.html" class="airmail-postcard">
                     <div class="postcard-body">
                         <div class="postcard-media">
-                            <img src="images/Caysasay_Ruins.jpg" alt="Historic Caysasay Ruins in Batangas" loading="lazy">
+                            <img src="images/Caysasay_Ruins.jpg" alt="Caysasay Ruins in Taal, District 1"
+                                loading="lazy">
                         </div>
                         <div class="postcard-content">
                             <div>
                                 <div class="postcard-top">
-                                    <span class="airmail-tag">AIR MAIL • HERITAGE</span>
-                                    <span class="postcard-place">📍 Taal &amp; Lemery</span>
+                                    <span class="airmail-tag">DISTRICT 1 • 7 SPOTS</span>
+                                    <span class="postcard-place">📍 Taal, Lemery, Calatagan &amp; Calaca</span>
                                 </div>
-                                <h3>Taal Basilica, Agoncillo House &amp; Caysasay</h3>
-                                <p>Stroll past 19th-century ancestral mansions, explore Caysasay’s coral-stone ruins,
-                                    and stand inside Asia’s largest Catholic church.</p>
+                                <h3>Heritage Towns, Castles &amp; Lagoons</h3>
+                                <p>Visit Taal Minor Basilica, Felipe Agoncillo House, Caysasay Ruins, Fantasy World,
+                                    Lago de Oro, Kape’t Balay, and Esteban’s Lomi.</p>
                             </div>
                             <div class="postcard-footer">
-                                <span>HERITAGE CORRIDOR</span>
-                                <span class="postcard-link">View Heritage Spots →</span>
+                                <span>WESTERN BATANGAS</span>
+                                <span class="postcard-link">Open District 1 →</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <a href="destinations.html#shrines" class="airmail-postcard">
+                <a href="district_2.html" class="airmail-postcard">
                     <div class="postcard-body">
                         <div class="postcard-media">
-                            <img src="images/Simbahang_bato.jpg" alt="Simbahang Bato natural stone chapel in Laurel, Batangas" loading="lazy">
+                            <img src="images/Mt-gulugod-baboy.jpg" alt="Mt. Gulugod Baboy in Mabini, District 2"
+                                loading="lazy">
                         </div>
                         <div class="postcard-content">
                             <div>
                                 <div class="postcard-top">
-                                    <span class="airmail-tag">AIR MAIL • PILGRIMAGE</span>
-                                    <span class="postcard-place">📍 Batangas City, Santo Tomas &amp; Laurel</span>
+                                    <span class="airmail-tag">DISTRICT 2 • 11 SPOTS</span>
+                                    <span class="postcard-place">📍 Mabini, Tingloy, San Pascual &amp; Bauan</span>
                                 </div>
-                                <h3>Montemaria, Padre Pio &amp; Simbahang Bato</h3>
-                                <p>Visit towering seaside monuments, serene bamboo-arched pilgrimage grounds, and a
-                                    natural stone cave chapel in Laurel.</p>
+                                <h3>Dive Coves, Island Beaches &amp; Ridges</h3>
+                                <p>Explore Masasa Beach, Sombrero Island, Anilao dive resorts, Mt. Gulugod Baboy,
+                                    Mag-Asawang Bato, Kalumala Heights, and San Pascual.</p>
                             </div>
                             <div class="postcard-footer">
-                                <span>FAITH &amp; REFLECTION</span>
-                                <span class="postcard-link">View Shrines →</span>
+                                <span>PENINSULA &amp; ISLANDS</span>
+                                <span class="postcard-link">Open District 2 →</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <a href="destinations.html#nature" class="airmail-postcard">
+                <a href="district_3.html" class="airmail-postcard">
                     <div class="postcard-body">
                         <div class="postcard-media">
-                            <img src="images/Acuatico_resort.jpg" alt="Acuatico Beach Resort in Laiya, San Juan, Batangas" loading="lazy">
+                            <img src="images/Simbahang_bato.jpg" alt="Simbahang Bato in Laurel, District 3"
+                                loading="lazy">
                         </div>
                         <div class="postcard-content">
                             <div>
                                 <div class="postcard-top">
-                                    <span class="airmail-tag">AIR MAIL • NATURE &amp; PLAY</span>
-                                    <span class="postcard-place">📍 San Nicolas, Mabini, Calatagan &amp; San Juan</span>
+                                    <span class="airmail-tag">DISTRICT 3 • 3 SPOTS</span>
+                                    <span class="postcard-place">📍 San Nicolas, Laurel &amp; Santo Tomas</span>
                                 </div>
-                                <h3>Lakeside Walks, Summits &amp; Coastal Resorts</h3>
-                                <p>Walk San Nicolas Baywalk, hike Mt. Gulugod Baboy, wakeboard at Lago de Oro, or enjoy
-                                    Acuatico and Batangas adventure parks.</p>
+                                <h3>Taal Lake Promenade &amp; Sacred Shrines</h3>
+                                <p>Stroll along San Nicolas Baywalk facing Taal Volcano, and visit Simbahang Bato and
+                                    Padre Pio International Shrine.</p>
                             </div>
                             <div class="postcard-footer">
-                                <span>LAKE TO SEA</span>
-                                <span class="postcard-link">View Coast &amp; Parks →</span>
+                                <span>NORTHERN &amp; LAKESIDE</span>
+                                <span class="postcard-link">Open District 3 →</span>
                             </div>
                         </div>
                     </div>
                 </a>
 
-                <a href="destinations.html#food" class="airmail-postcard">
+                <a href="district_4.html" class="airmail-postcard">
                     <div class="postcard-body">
                         <div class="postcard-media">
-                            <img src="images/Kapet_balay.jpg" alt="Kape't Balay café in Calaca, Batangas" loading="lazy">
+                            <img src="images/Laiya_adventure_park.jpg"
+                                alt="Laiya Adventure Park in San Juan, District 4" loading="lazy">
                         </div>
                         <div class="postcard-content">
                             <div>
                                 <div class="postcard-top">
-                                    <span class="airmail-tag">AIR MAIL • CULINARY</span>
-                                    <span class="postcard-place">📍 Calaca, Taal &amp; Across Batangas</span>
+                                    <span class="airmail-tag">DISTRICT 4 • 5 SPOTS</span>
+                                    <span class="postcard-place">📍 San Juan (Laiya), Lipa &amp; Batangas City</span>
                                 </div>
-                                <h3>Kape’t Balay, Esteban’s &amp; AA’s Lomi</h3>
-                                <p>Fuel every road trip with cozy café pours in Calaca and thick, savory Batangas lomi
-                                    loaded with toppings at iconic lomi houses.</p>
+                                <h3>Laiya Resorts, Thrill Parks &amp; Lomi</h3>
+                                <p>Unwind at Acuatico Beach Resort, ride Laiya &amp; Fiesta Adventure Parks, visit
+                                    Montemaria Shrine, and enjoy AA’s Lomi.</p>
                             </div>
                             <div class="postcard-footer">
-                                <span>LOCAL COMFORT</span>
-                                <span class="postcard-link">View Food Spots →</span>
+                                <span>EASTERN &amp; CENTRAL</span>
+                                <span class="postcard-link">Open District 4 →</span>
                             </div>
                         </div>
                     </div>
@@ -222,8 +234,9 @@
             </div>
 
             <div class="section-cta">
-                <p>Ready to map out your trip? Browse all 16 featured Batangas landmarks, resorts, adventure parks, and lomi stops with photos and official link slots.</p>
-                <a href="destinations.html" class="btn-primary">Open Destinations Directory</a>
+                <p>Want to see the original combined directory in one place? You can also browse the full province-wide
+                    highlights page.</p>
+                <a href="destinations.html" class="btn-primary">View Combined Directory</a>
             </div>
         </section>
 
@@ -231,53 +244,57 @@
         <section id="routes" class="routes-section">
             <div class="routes-header">
                 <h2>Suggested Day-Trip Loops</h2>
-                <p>Group nearby towns for an effortless weekend drive from Metro Manila via SLEX and STAR Tollway.</p>
+                <p>Group nearby towns across Batangas districts for an effortless weekend drive from Metro Manila via
+                    SLEX and STAR Tollway.</p>
             </div>
 
             <div class="routes-grid">
                 <article class="route-card route-card--heritage">
                     <div>
-                        <span class="route-badge">Loop 01 • West Batangas</span>
+                        <span class="route-badge">Loop 01 • Districts 1 &amp; 3</span>
                         <h3>Taal Lake &amp; Heritage Trail</h3>
-                        <p>Pair Spanish-era architecture and lakeside views in Taal, San Nicolas, and Lemery with a classic lomi stop.</p>
+                        <p>Pair Spanish-era architecture and lakeside views in Taal, San Nicolas, and Lemery with a
+                            classic lomi stop.</p>
                     </div>
                     <ul class="route-stops">
-                        <li>Taal Minor Basilica</li>
-                        <li>Felipe Agoncillo House</li>
-                        <li>Caysasay Ruins</li>
-                        <li>San Nicolas Baywalk</li>
-                        <li>Fantasy World</li>
-                        <li>Esteban’s Lomi</li>
+                        <li><a href="district_1.html#stop-02">Taal Minor Basilica</a></li>
+                        <li><a href="district_1.html#stop-03">Felipe Agoncillo House</a></li>
+                        <li><a href="district_1.html#stop-01">Caysasay Ruins</a></li>
+                        <li><a href="district_3.html#stop-03">San Nicolas Baywalk</a></li>
+                        <li><a href="district_1.html#stop-04">Fantasy World</a></li>
+                        <li><a href="district_1.html#stop-07">Esteban’s Lomi</a></li>
                     </ul>
                 </article>
 
                 <article class="route-card route-card--coast">
                     <div>
-                        <span class="route-badge">Loop 02 • Coast &amp; Peaks</span>
+                        <span class="route-badge">Loop 02 • Districts 2, 1 &amp; 4</span>
                         <h3>Mountains, Bays &amp; Beach Resorts</h3>
-                        <p>Start with a sunrise hike in Mabini, wakeboard in Calatagan, or spend the afternoon along Laiya’s white-sand coast.</p>
+                        <p>Start with a sunrise hike in Mabini, hop to Masasa Beach, wakeboard in Calatagan, or unwind
+                            in Laiya.</p>
                     </div>
                     <ul class="route-stops">
-                        <li>Mt. Gulugod Baboy</li>
-                        <li>Lago de Oro Calatagan</li>
-                        <li>Acuatico Beach Resort</li>
-                        <li>Laiya Adventure Park</li>
-                        <li>Montemaria Shrine</li>
+                        <li><a href="district_2.html#stop-05">Mt. Gulugod Baboy</a></li>
+                        <li><a href="district_2.html#stop-01">Masasa Beach</a></li>
+                        <li><a href="district_1.html#stop-05">Lago de Oro Calatagan</a></li>
+                        <li><a href="district_4.html#stop-01">Acuatico Beach Resort</a></li>
+                        <li><a href="district_4.html#stop-04">Montemaria Shrine</a></li>
                     </ul>
                 </article>
 
                 <article class="route-card route-card--food">
                     <div>
-                        <span class="route-badge">Loop 03 • Inland &amp; Cravings</span>
+                        <span class="route-badge">Loop 03 • Districts 3, 4 &amp; 1</span>
                         <h3>Shrines, Family Parks &amp; Comfort Food</h3>
-                        <p>Combine peaceful pilgrimage visits and family attractions with Batangas café culture and overloaded lomi bowls.</p>
+                        <p>Combine peaceful pilgrimage visits and family attractions with Batangas café culture and
+                            overloaded lomi bowls.</p>
                     </div>
                     <ul class="route-stops">
-                        <li>Padre Pio Shrine</li>
-                        <li>Simbahang Bato</li>
-                        <li>Fiesta Adventure Park</li>
-                        <li>Kape’t Balay</li>
-                        <li>AA’s Lomi</li>
+                        <li><a href="district_3.html#stop-02">Padre Pio Shrine</a></li>
+                        <li><a href="district_3.html#stop-01">Simbahang Bato</a></li>
+                        <li><a href="district_4.html#stop-03">Fiesta Adventure Park</a></li>
+                        <li><a href="district_1.html#stop-06">Kape’t Balay</a></li>
+                        <li><a href="district_4.html#stop-05">AA’s Lomi</a></li>
                     </ul>
                 </article>
             </div>
@@ -289,10 +306,11 @@
             <div class="footer-brand">BATANGAS <span>ALA EH!</span> — Tourism Guide</div>
             <div class="footer-links">
                 <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
                 <a href="destinations.html">All Destinations</a>
-                <a href="destinations.html#heritage">Heritage</a>
-                <a href="destinations.html#nature">Nature &amp; Resorts</a>
-                <a href="destinations.html#food">Lomi &amp; Coffee</a>
             </div>
         </div>
     </footer>

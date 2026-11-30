@@ -40,48 +40,26 @@ body {
     overflow-x: hidden;
 }
 
-.skip-link {
-    position: absolute;
-    top: 0.75rem;
-    left: 0.75rem;
-    z-index: 1000;
-    padding: 0.65rem 1rem;
-    border-radius: 6px;
-    background: var(--paper-white);
-    color: var(--ink-navy);
-    font-weight: 700;
-    transform: translateY(-180%);
+/* Sticky Navigation */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    width: 100%;
+    background: rgba(246, 248, 249, 0.9);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 71, 171, 0.08);
 }
 
-.skip-link:focus {
-    transform: translateY(0);
-}
-
-.image-fallback {
-    display: grid;
-    place-items: center;
-    min-height: 180px;
-    background: linear-gradient(135deg, rgba(0, 168, 232, 0.18), rgba(255, 183, 3, 0.24)), #e2e8f0;
-    color: var(--ink-muted);
-    text-align: center;
-    font-size: 0.82rem;
-    font-weight: 700;
-}
-
-.image-fallback::after {
-    content: attr(data-fallback);
-    max-width: 80%;
-    line-height: 1.4;
-}
-
-/* Navigation */
-header {
+.header-inner,
+header:not(.site-header) {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 1rem;
-    padding: 1.25rem 6%;
+    padding: 1.05rem 6%;
     max-width: 1280px;
     margin: 0 auto;
 }
@@ -108,7 +86,7 @@ nav {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 1.5rem;
+    gap: 1.35rem;
 }
 
 nav a {
@@ -162,40 +140,20 @@ nav a.active {
     position: absolute;
     inset: 0;
     background: linear-gradient(105deg,
-            rgba(246, 248, 249, 0.9) 0%,
-            rgba(246, 248, 249, 0.75) 55%,
+            rgba(246, 248, 249, 0.94) 0%,
+            rgba(246, 248, 249, 0.78) 55%,
             rgba(246, 248, 249, 0.45) 100%);
 }
 
-.video-audio-toggle {
-    position: absolute;
-    top: 1rem;
-    right: 6%;
-    z-index: 3;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 0.5rem 1rem;
-    border: 2px solid var(--batangas-blue);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.94);
-    color: var(--batangas-blue);
-    font-family: 'Courier Prime', monospace;
-    font-size: 0.82rem;
-    font-weight: 700;
-    cursor: pointer;
-    box-shadow: 0 8px 20px rgba(10, 37, 64, 0.12);
-    transition: transform 0.2s, background 0.2s;
-}
-
-.video-audio-toggle:hover {
-    transform: translateY(-1px);
-    background: #fff;
-}
-
-.video-audio-toggle:focus-visible {
-    outline: 3px solid var(--sun-gold);
-    outline-offset: 3px;
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        translate: 0 18px;
+    }
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
 }
 
 .hero-container {
@@ -208,6 +166,10 @@ nav a.active {
     grid-template-columns: 1.1fr 0.9fr;
     gap: 3rem;
     align-items: center;
+}
+
+.hero-container > div:first-child {
+    animation: fadeUp 0.6s ease-out both;
 }
 
 .postmark-badge {
@@ -235,6 +197,10 @@ nav a.active {
     margin-bottom: 1rem;
 }
 
+.hero h1 {
+    text-shadow: 0 2px 14px rgba(246, 248, 249, 0.95);
+}
+
 .hero h1 .highlight,
 .page-hero h1 .highlight {
     color: var(--sunset-orange);
@@ -246,6 +212,7 @@ nav a.active {
     color: var(--ink-navy);
     max-width: 540px;
     margin-bottom: 2rem;
+    text-shadow: 0 1px 12px rgba(246, 248, 249, 0.95);
 }
 
 .cta-group {
@@ -310,26 +277,31 @@ nav a.active {
     background-image: radial-gradient(var(--bg-parchment) 4px, transparent 4.5px);
     background-size: 16px 16px;
     background-position: -8px -8px;
+    animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .stamp-card:nth-child(1) {
     --stamp-color: #0047ab;
     transform: rotate(-3deg);
+    animation-delay: 0.08s;
 }
 
 .stamp-card:nth-child(2) {
     --stamp-color: #9e472a;
     transform: rotate(2.5deg) translateY(14px);
+    animation-delay: 0.16s;
 }
 
 .stamp-card:nth-child(3) {
     --stamp-color: #008751;
     transform: rotate(2deg);
+    animation-delay: 0.24s;
 }
 
 .stamp-card:nth-child(4) {
     --stamp-color: #6b4c9a;
     transform: rotate(-2.5deg) translateY(14px);
+    animation-delay: 0.32s;
 }
 
 .stamp-card:hover {
@@ -393,6 +365,7 @@ nav a.active {
     margin-top: -11rem;
     z-index: 1;
     line-height: 0;
+    overflow: hidden;
 }
 
 .vector-shoreline--compact {
@@ -405,11 +378,25 @@ nav a.active {
     display: block;
 }
 
+@keyframes waveDrift {
+    from {
+        transform: translateX(-18px) translateY(0);
+    }
+    to {
+        transform: translateX(18px) translateY(3px);
+    }
+}
+
+.shoreline-wave {
+    animation: waveDrift 7s ease-in-out infinite alternate;
+}
+
 /* Postcard Itinerary Section */
 .destinations-section {
     background: var(--batangas-blue);
     color: #fff;
     padding: 4rem 6% 5.5rem;
+    scroll-margin-top: 5rem;
 }
 
 .section-header {
@@ -502,11 +489,55 @@ nav a.active {
 }
 
 .postcard-content {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     gap: 0.85rem;
     min-width: 0;
+    overflow: hidden;
+}
+
+.postcard-content > *,
+.destination-body > * {
+    position: relative;
+    z-index: 1;
+}
+
+.postcard-content::after,
+.destination-body::after {
+    content: "VISIT\A BATANGAS";
+    white-space: pre;
+    position: absolute;
+    right: -0.35rem;
+    top: 2.2rem;
+    width: 78px;
+    height: 78px;
+    border-radius: 999px;
+    border: 2px dashed var(--batangas-blue);
+    outline: 1.5px solid rgba(0, 71, 171, 0.4);
+    outline-offset: -6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.62rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.7px;
+    color: var(--batangas-blue);
+    opacity: 0;
+    transform: rotate(-16deg) scale(0.9);
+    pointer-events: none;
+    z-index: 0;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.airmail-postcard:hover .postcard-content::after,
+.destination-card:hover .destination-body::after {
+    opacity: 0.14;
+    transform: rotate(-8deg) scale(1);
 }
 
 .postcard-top {
@@ -601,6 +632,7 @@ nav a.active {
     padding: 5rem 6%;
     max-width: 1280px;
     margin: 0 auto;
+    scroll-margin-top: 5rem;
 }
 
 .routes-header {
@@ -681,15 +713,29 @@ nav a.active {
 }
 
 .route-stops li {
+    display: flex;
+}
+
+.route-stops a {
     font-size: 0.8rem;
     font-weight: 600;
     background: var(--bg-parchment);
     color: var(--ink-navy);
-    padding: 0.3rem 0.65rem;
+    text-decoration: none;
+    padding: 0.34rem 0.72rem;
     border-radius: 999px;
+    border: 1px solid rgba(0, 71, 171, 0.14);
+    transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.15s;
 }
 
-/* Destinations Page — Pure HTML & CSS Radio Filter */
+.route-stops a:hover {
+    background: var(--route-accent, var(--batangas-blue));
+    border-color: var(--route-accent, var(--batangas-blue));
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+/* Destinations & District Pages — Pure HTML & CSS Radio Filter */
 .filter-radio {
     position: absolute;
     opacity: 0;
@@ -741,7 +787,11 @@ nav a.active {
 #cat-shrines:checked ~ .page-hero label[for="cat-shrines"],
 #cat-nature:checked ~ .page-hero label[for="cat-nature"],
 #cat-adventure:checked ~ .page-hero label[for="cat-adventure"],
-#cat-food:checked ~ .page-hero label[for="cat-food"] {
+#cat-food:checked ~ .page-hero label[for="cat-food"],
+#cat-1:checked ~ .page-hero label[for="cat-1"],
+#cat-2:checked ~ .page-hero label[for="cat-2"],
+#cat-3:checked ~ .page-hero label[for="cat-3"],
+#cat-4:checked ~ .page-hero label[for="cat-4"] {
     background: var(--batangas-blue);
     color: #fff;
 }
@@ -750,8 +800,27 @@ nav a.active {
 #cat-shrines:checked ~ .directory-section .category-group:not([data-group="shrines"]),
 #cat-nature:checked ~ .directory-section .category-group:not([data-group="nature"]),
 #cat-adventure:checked ~ .directory-section .category-group:not([data-group="adventure"]),
-#cat-food:checked ~ .directory-section .category-group:not([data-group="food"]) {
+#cat-food:checked ~ .directory-section .category-group:not([data-group="food"]),
+#cat-1:checked ~ .directory-section .category-group:not([data-group="1"]),
+#cat-2:checked ~ .directory-section .category-group:not([data-group="2"]),
+#cat-3:checked ~ .directory-section .category-group:not([data-group="3"]),
+#cat-4:checked ~ .directory-section .category-group:not([data-group="4"]) {
     display: none;
+}
+
+.district-media-placeholder,
+.district-modal-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(0, 135, 81, 0.14), rgba(0, 71, 171, 0.14));
+    color: var(--batangas-blue);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.25rem;
+    text-align: center;
+    padding: 1rem;
 }
 
 .directory-section {
@@ -778,7 +847,7 @@ nav a.active {
 .category-group {
     max-width: 1280px;
     margin: 0 auto 3.5rem;
-    scroll-margin-top: 1.5rem;
+    scroll-margin-top: 5.5rem;
 }
 
 .category-group:last-child {
@@ -830,7 +899,7 @@ nav a.active {
             #ffffff 48px);
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
     transition: transform 0.22s ease, box-shadow 0.22s ease;
-    scroll-margin-top: 2rem;
+    scroll-margin-top: 5.5rem;
 }
 
 .destination-card:hover {
@@ -919,11 +988,13 @@ nav a.active {
 }
 
 .destination-body {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     gap: 0.85rem;
     min-width: 0;
+    overflow: hidden;
 }
 
 .destination-top {
@@ -979,8 +1050,21 @@ nav a.active {
     font-size: 0.8rem;
     font-weight: 700;
     color: var(--taal-emerald);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.45rem;
     overflow-wrap: break-word;
+}
+
+.destination-timing {
+    display: inline-block;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--ink-navy);
+    background: var(--bg-parchment);
+    border: 1px solid rgba(10, 37, 64, 0.14);
+    border-radius: 999px;
+    padding: 0.16rem 0.55rem;
+    margin-bottom: 0.5rem;
 }
 
 .destination-inner p {
@@ -1081,6 +1165,8 @@ nav a.active {
     z-index: 1;
     width: 100%;
     max-width: 820px;
+    max-height: 90vh;
+    overflow-y: auto;
     background: var(--paper-white);
     color: var(--ink-navy);
     border-radius: 14px;
@@ -1095,6 +1181,12 @@ nav a.active {
             #ffffff 36px,
             #ffffff 48px);
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    transform: scale(0.95) translateY(14px);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.spot-modal:target .modal-card {
+    transform: scale(1) translateY(0);
 }
 
 .modal-inner {
@@ -1211,6 +1303,33 @@ nav a.active {
     color: var(--sun-gold);
 }
 
+/* Pure HTML Back-to-Top Anchor */
+.back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 40;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.6rem 1rem;
+    border-radius: 999px;
+    background: var(--sunset-orange);
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.82rem;
+    font-weight: 700;
+    box-shadow: 0 10px 24px rgba(10, 37, 64, 0.28);
+    border: 2px solid #fff;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.back-to-top:hover {
+    background: var(--batangas-blue);
+    transform: translateY(-2px);
+}
+
 @media (max-width: 1024px) {
     .postcard-grid,
     .destination-grid {
@@ -1238,17 +1357,6 @@ nav a.active {
 }
 
 @media (max-width: 640px) {
-    .hero-container {
-        padding-top: 4.5rem;
-    }
-
-    .video-audio-toggle {
-        top: 0.75rem;
-        right: 4%;
-        padding: 0.45rem 0.75rem;
-        font-size: 0.75rem;
-    }
-
     .postcard-body,
     .destination-inner,
     .modal-inner {
@@ -1266,77 +1374,55 @@ nav a.active {
     }
 }
 
-.destination-card--coastal {
-    --card-stripe: var(--lagoon-cyan);
-    --tag-color: var(--batangas-blue);
+/* Scroll-Driven Reveals (progressive enhancement in pure CSS) */
+@supports (animation-timeline: view()) {
+    .airmail-postcard,
+    .route-card,
+    .destination-card {
+        animation: fadeUp linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 22%;
+    }
 }
 
-.destination-card--hiking {
-    --card-stripe: var(--taal-emerald);
-    --tag-color: var(--taal-emerald);
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }
 
-.destination-card--landmarks {
-    --card-stripe: var(--terracotta);
-    --tag-color: var(--terracotta);
+
+/* Scroll-Driven Reveals (progressive enhancement in pure CSS) */
+@supports (animation-timeline: view()) {
+    .airmail-postcard,
+    .route-card,
+    .destination-card {
+        animation: fadeUp linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 22%;
+    }
 }
 
-#cat-all:checked ~ .page-hero label[for="cat-all"],
-#cat-coastal:checked ~ .page-hero label[for="cat-coastal"],
-#cat-hiking:checked ~ .page-hero label[for="cat-hiking"],
-#cat-landmarks:checked ~ .page-hero label[for="cat-landmarks"] {
-    background: var(--batangas-blue);
-    color: #fff;
-}
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-.district-media-placeholder,
-.district-modal-placeholder {
-    width: 100%;
-    height: 100%;
-    min-height: 225px;
-    display: grid;
-    place-items: center;
-    background:
-        radial-gradient(circle at 82% 18%, rgba(255, 183, 3, 0.78) 0 7%, transparent 7.5%),
-        linear-gradient(150deg, rgba(0, 168, 232, 0.9), rgba(0, 71, 171, 0.95) 58%, var(--taal-emerald));
-    color: #fff;
-    font-family: 'Fredoka', sans-serif;
-    font-size: 1.25rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-}
-
-.district-media-placeholder::before,
-.district-modal-placeholder::before {
-    content: "";
-    position: absolute;
-    width: 55%;
-    height: 30%;
-    bottom: 18%;
-    border-radius: 50%;
-    border: 10px solid rgba(255, 255, 255, 0.28);
-    border-top: 0;
-}
-
-.destination-card--hiking .district-media-placeholder {
-    background: linear-gradient(150deg, #ffb703, #008751 68%, #0047ab);
-}
-
-.destination-card--landmarks .district-media-placeholder {
-    background: linear-gradient(150deg, #9e472a, #ff6b00 58%, #0047ab);
-}
-
-.district-modal-placeholder {
-    min-height: 280px;
-    border-radius: 8px;
-}
-
-.district-modal-placeholder span,
-.district-media-placeholder {
-    position: relative;
-    z-index: 1;
-}
-
-body.modal-open {
-    overflow: hidden;
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }

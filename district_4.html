@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>District 4 Destinations — Visit Batangas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-lockup">
+                <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
+            </a>
+            <nav aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html" class="nav-cta active">District 4</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <input type="radio" name="category-filter" id="cat-all" class="filter-radio" checked>
+        <input type="radio" name="category-filter" id="cat-1" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-2" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-3" class="filter-radio">
+
+        <section class="page-hero">
+            <span class="postmark-badge">DISTRICT 4 DIRECTORY • 5 LOCATIONS</span>
+            <h1>Explore <span class="highlight">District 4</span></h1>
+            <p class="page-hero-lead">
+                Head east and south across San Juan (Laiya), Lipa City, and Batangas City—for white-sand beach resorts,
+                zip-line adventure parks, seaside pilgrimage landmarks, and overload Batangas lomi.
+            </p>
+
+            <div class="filter-bar" aria-label="Filter District 4 destinations by category">
+                <label for="cat-all" class="filter-btn">All Spots (5)</label>
+                <label for="cat-1" class="filter-btn">Beaches &amp; Adventure (3)</label>
+                <label for="cat-2" class="filter-btn">Shrines &amp; Landmarks (1)</label>
+                <label for="cat-3" class="filter-btn">Lomi &amp; Food (1)</label>
+            </div>
+        </section>
+
+        <div class="vector-shoreline vector-shoreline--compact" aria-hidden="true">
+            <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+                <path fill="#ffb703" d="M0,150 Q240,80 520,145 T1080,120 T1440,140 L1440,240 L0,240 Z" />
+                <path fill="#ff6b00" d="M0,165 Q360,115 720,165 T1440,135 L1440,240 L0,240 Z" />
+                <path fill="#008751" d="M350,185 L435,95 L465,105 L495,95 L585,185 Z" />
+                <path fill="#00a86b" d="M620,185 Q840,125 1060,185 Z" />
+                <rect x="0" y="180" width="1440" height="35" fill="#00a8e8" />
+                <path class="shoreline-wave" fill="#0095d1"
+                    d="M-80,198 Q80,188 240,198 T560,198 T880,198 T1200,198 T1520,198 L1520,218 L-80,218 Z" />
+                <rect x="0" y="210" width="1440" height="30" fill="#0047ab" />
+            </svg>
+        </div>
+
+        <section id="directory" class="directory-section">
+            <div class="directory-meta">
+                <span class="directory-count">5 DISTRICT 4 DESTINATIONS • CLICK CARD FOR DETAIL VIEW</span>
+                <span class="section-subtitle">SAN JUAN (LAIYA) • LIPA • BATANGAS CITY</span>
+            </div>
+
+            <!-- Group 1: Beaches & Adventure -->
+            <section id="beaches-adventure" class="category-group" data-group="1">
+                <div class="category-heading">
+                    <h2>Beaches &amp; Adventure Parks</h2>
+                    <span>03 DESTINATIONS • SAN JUAN &amp; LIPA CITY</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-01" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-01" class="destination-media-link" aria-label="View larger preview of Acuatico Beach Resort">
+                                <img src="images/Acuatico_resort.jpg" alt="Acuatico Beach Resort infinity pool in Laiya, Batangas">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #01</span>
+                                        <span class="destination-tag">Nature &amp; Resorts</span>
+                                    </div>
+                                    <a href="#modal-01" class="destination-title-link">
+                                        <h3>Acuatico Beach Resort</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Laiya, San Juan, Batangas</div>
+                                    <p>Signature Laiya beachfront getaway celebrated for its infinity pool facing
+                                        Tayabas Bay, palm-lined sands, and relaxing stay.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <a class="ext-link" href="https://acuaticoresort.com.ph/" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-02" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-02" class="destination-media-link" aria-label="View larger preview of Laiya Adventure Park">
+                                <img src="images/Laiya_adventure_park.jpg" alt="Laiya Adventure Park zip-line and obstacle activities in San Juan, Batangas">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #02</span>
+                                        <span class="destination-tag">Parks &amp; Adventure</span>
+                                    </div>
+                                    <a href="#modal-02" class="destination-title-link">
+                                        <h3>Laiya Adventure Park</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Laiya, San Juan, Batangas</div>
+                                    <p>High-energy outdoor park near Laiya’s coast featuring zip-lines, giant swings,
+                                        aerial obstacle courses, and wall climbing.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-03" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-03" class="destination-media-link" aria-label="View larger preview of Fiesta Adventure Park">
+                                <img src="images/Fiesta_adventure_park.jpg" alt="Fiesta Adventure Park attractions in Lipa City, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #03</span>
+                                        <span class="destination-tag">Parks &amp; Adventure</span>
+                                    </div>
+                                    <a href="#modal-03" class="destination-title-link">
+                                        <h3>Fiesta Adventure Park</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Lipa City, Batangas</div>
+                                    <p>A family-friendly leisure park in Lipa combining amusement rides, arcade and
+                                        laser-tag zones, and colorful outdoor water slides.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 2: Shrines & Landmarks -->
+            <section id="shrines-landmarks" class="category-group" data-group="2">
+                <div class="category-heading">
+                    <h2>Shrines &amp; Landmarks</h2>
+                    <span>01 DESTINATION • BATANGAS CITY</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-04" class="destination-card destination-card--shrines">
+                        <div class="destination-inner">
+                            <a href="#modal-04" class="destination-media-link" aria-label="View larger preview of Montemaria Shrine">
+                                <img src="images/Montemaria_shrine.jpg" alt="Montemaria Shrine Mother of All Asia statue in Batangas City" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #04</span>
+                                        <span class="destination-tag">Shrines &amp; Faith</span>
+                                    </div>
+                                    <a href="#modal-04" class="destination-title-link">
+                                        <h3>Montemaria Shrine</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Pagkilatan, Batangas City</div>
+                                    <p>Home to the towering Mother of All Asia statue overlooking Batangas Bay, with
+                                        panoramic coastal decks, chapels, and pilgrimage halls.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 3: Lomi & Food -->
+            <section id="food" class="category-group" data-group="3">
+                <div class="category-heading">
+                    <h2>Lomi &amp; Comfort Food</h2>
+                    <span>01 DESTINATION • LIPA, BATANGAS CITY &amp; SAN JUAN</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-05" class="destination-card destination-card--food">
+                        <div class="destination-inner">
+                            <a href="#modal-05" class="destination-media-link" aria-label="View larger preview of AA's Lomi">
+                                <img src="images/aa's_lomi.jpg" alt="AA's Lomi overload bowl in Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #05</span>
+                                        <span class="destination-tag">Lomi &amp; Food</span>
+                                    </div>
+                                    <a href="#modal-05" class="destination-title-link">
+                                        <h3>AA’s Lomi</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Lipa, Batangas City &amp; San Juan</div>
+                                    <p>A crowd-favorite Batangas lomi spot known for generous overload bowls stacked
+                                        with chicharon, kikiam, meatballs, and thick egg noodles.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <!-- Pure CSS :target Modals -->
+        <div id="modal-01" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-01">
+            <a href="#stop-01" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-01" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Acuatico_resort.jpg" alt="Acuatico Beach Resort infinity pool in Laiya, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Nature &amp; Resorts • Stop #01</span>
+                        <h3 id="modal-title-01">Acuatico Beach Resort</h3>
+                        <div class="destination-location">📍 Laiya, San Juan, Batangas</div>
+                        <p>Signature Laiya beachfront getaway celebrated for its infinity pool facing Tayabas Bay, palm-fringed shoreline, and resort-style relaxation.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="https://acuaticoresort.com.ph/" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-02" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-02">
+            <a href="#stop-02" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-02" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Laiya_adventure_park.jpg" alt="Laiya Adventure Park zip-line and obstacle activities in San Juan, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Parks &amp; Adventure • Stop #02</span>
+                        <h3 id="modal-title-02">Laiya Adventure Park</h3>
+                        <div class="destination-location">📍 Laiya, San Juan, Batangas</div>
+                        <p>High-energy outdoor park near Laiya’s coastline featuring zip-lines, giant swings, aerial obstacle courses, and wall climbing for groups.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-03" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-03">
+            <a href="#stop-03" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-03" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Fiesta_adventure_park.jpg" alt="Fiesta Adventure Park attractions in Lipa City, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Parks &amp; Adventure • Stop #03</span>
+                        <h3 id="modal-title-03">Fiesta Adventure Park</h3>
+                        <div class="destination-location">📍 Lipa City, Batangas</div>
+                        <p>A family-friendly leisure park in Lipa combining amusement rides, arcade and laser-tag play zones, and colorful outdoor water slides.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-04" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-04">
+            <a href="#stop-04" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-04" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Montemaria_shrine.jpg" alt="Montemaria Shrine Mother of All Asia statue in Batangas City"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Shrines &amp; Faith • Stop #04</span>
+                        <h3 id="modal-title-04">Montemaria Shrine</h3>
+                        <div class="destination-location">📍 Pagkilatan, Batangas City</div>
+                        <p>Home to the towering Mother of All Asia statue overlooking Batangas Bay, featuring panoramic coastal decks, chapels, and pilgrimage halls.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-05" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-05">
+            <a href="#stop-05" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-05" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/aa's_lomi.jpg" alt="AA's Lomi overload bowl in Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Lomi &amp; Food • Stop #05</span>
+                        <h3 id="modal-title-05">AA’s Lomi</h3>
+                        <div class="destination-location">📍 Lipa, Batangas City &amp; San Juan</div>
+                        <p>A crowd-favorite Batangas lomi spot known for generous overload bowls stacked with chicharon, kikiam, meatballs, and rich egg noodles.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">BATANGAS <span>ALA EH!</span> — Tourism Guide</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Back to category filters">↑ Filters</a>
+
+</body>
+
+</html>

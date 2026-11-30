@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>District 3 Destinations — Visit Batangas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-lockup">
+                <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
+            </a>
+            <nav aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html" class="nav-cta active">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <input type="radio" name="category-filter" id="cat-all" class="filter-radio" checked>
+        <input type="radio" name="category-filter" id="cat-1" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-2" class="filter-radio">
+
+        <section class="page-hero">
+            <span class="postmark-badge">DISTRICT 3 DIRECTORY • 3 LOCATIONS</span>
+            <h1>Explore <span class="highlight">District 3</span></h1>
+            <p class="page-hero-lead">
+                Journey through Northern and Taal-lakeside Batangas in San Nicolas, Laurel, and Santo Tomas—featuring
+                volcano-facing boardwalks, cave chapels, and national pilgrimage shrines.
+            </p>
+
+            <div class="filter-bar" aria-label="Filter District 3 destinations by category">
+                <label for="cat-all" class="filter-btn">All Spots (3)</label>
+                <label for="cat-1" class="filter-btn">Shrines &amp; Faith (2)</label>
+                <label for="cat-2" class="filter-btn">Lakeside &amp; Nature (1)</label>
+            </div>
+        </section>
+
+        <div class="vector-shoreline vector-shoreline--compact" aria-hidden="true">
+            <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+                <path fill="#ffb703" d="M0,150 Q240,80 520,145 T1080,120 T1440,140 L1440,240 L0,240 Z" />
+                <path fill="#ff6b00" d="M0,165 Q360,115 720,165 T1440,135 L1440,240 L0,240 Z" />
+                <path fill="#008751" d="M350,185 L435,95 L465,105 L495,95 L585,185 Z" />
+                <path fill="#00a86b" d="M620,185 Q840,125 1060,185 Z" />
+                <rect x="0" y="180" width="1440" height="35" fill="#00a8e8" />
+                <path class="shoreline-wave" fill="#0095d1"
+                    d="M-80,198 Q80,188 240,198 T560,198 T880,198 T1200,198 T1520,198 L1520,218 L-80,218 Z" />
+                <rect x="0" y="210" width="1440" height="30" fill="#0047ab" />
+            </svg>
+        </div>
+
+        <section id="directory" class="directory-section">
+            <div class="directory-meta">
+                <span class="directory-count">3 DISTRICT 3 DESTINATIONS • CLICK CARD FOR DETAIL VIEW</span>
+                <span class="section-subtitle">SAN NICOLAS • LAUREL • SANTO TOMAS</span>
+            </div>
+
+            <!-- Group 1: Shrines & Faith -->
+            <section id="shrines" class="category-group" data-group="1">
+                <div class="category-heading">
+                    <h2>Shrines &amp; Faith</h2>
+                    <span>02 DESTINATIONS • LAUREL &amp; SANTO TOMAS</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-01" class="destination-card destination-card--shrines">
+                        <div class="destination-inner">
+                            <a href="#modal-01" class="destination-media-link" aria-label="View larger preview of Simbahang Bato">
+                                <img src="images/Simbahang_bato.jpg" alt="Simbahang Bato stone chapel in Laurel, Batangas">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #01</span>
+                                        <span class="destination-tag">Shrines &amp; Faith</span>
+                                    </div>
+                                    <a href="#modal-01" class="destination-title-link">
+                                        <h3>Simbahang Bato</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Brgy. San Gabriel, Laurel, Batangas</div>
+                                    <p>A tranquil natural stone cave transformed into a rock chapel dedicated to St.
+                                        Gabriel the Archangel, nestled in Laurel’s hillside trails.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-02" class="destination-card destination-card--shrines">
+                        <div class="destination-inner">
+                            <a href="#modal-02" class="destination-media-link" aria-label="View larger preview of Padre Pio International Shrine">
+                                <img src="images/Padre_Pio.jxl" alt="Padre Pio International Shrine in Santo Tomas, Batangas">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #02</span>
+                                        <span class="destination-tag">Shrines &amp; Faith</span>
+                                    </div>
+                                    <a href="#modal-02" class="destination-title-link">
+                                        <h3>Padre Pio International Shrine</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Santo Tomas, Batangas</div>
+                                    <p>National Shrine of Saint Padre Pio—known for its open-air salakot-inspired main
+                                        church, bamboo chapel, and serene prayer gardens.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 2: Lakeside & Nature -->
+            <section id="lakeside" class="category-group" data-group="2">
+                <div class="category-heading">
+                    <h2>Lakeside &amp; Nature</h2>
+                    <span>01 DESTINATION • SAN NICOLAS</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-03" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-03" class="destination-media-link" aria-label="View larger preview of San Nicolas Baywalk">
+                                <img src="images/San-Nicholas_baywalk.jpg" alt="San Nicolas Baywalk overlooking Taal Lake" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #03</span>
+                                        <span class="destination-tag">Lakeside &amp; Nature</span>
+                                    </div>
+                                    <a href="#modal-03" class="destination-title-link">
+                                        <h3>San Nicolas Baywalk</h3>
+                                    </a>
+                                    <div class="destination-location">📍 San Nicolas, Batangas</div>
+                                    <p>A breezy lakeside promenade along Taal Lake offering wide-open views of Taal
+                                        Volcano, golden-hour strolls, and peaceful waterfront spaces.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <a class="ext-link" href="https://sannicolasbatangas.gov.ph/baywalk/" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <!-- Pure CSS :target Modals -->
+        <div id="modal-01" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-01">
+            <a href="#stop-01" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-01" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Simbahang_bato.jpg" alt="Simbahang Bato stone chapel in Laurel, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Shrines &amp; Faith • Stop #01</span>
+                        <h3 id="modal-title-01">Simbahang Bato</h3>
+                        <div class="destination-location">📍 Brgy. San Gabriel, Laurel, Batangas</div>
+                        <p>A tranquil natural stone cave transformed into a rock chapel dedicated to St. Gabriel the Archangel, set amid lush Batangas hillside trails.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-02" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-02">
+            <a href="#stop-02" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-02" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Padre_Pio.jxl" alt="Padre Pio International Shrine in Santo Tomas, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Shrines &amp; Faith • Stop #02</span>
+                        <h3 id="modal-title-02">Padre Pio International Shrine</h3>
+                        <div class="destination-location">📍 Santo Tomas, Batangas</div>
+                        <p>National Shrine of Saint Padre Pio—famous for its open-air salakot-inspired main church, bamboo chapel, and serene prayer gardens.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-03" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-03">
+            <a href="#stop-03" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-03" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/San-Nicholas_baywalk.jpg" alt="San Nicolas Baywalk overlooking Taal Lake"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Lakeside &amp; Nature • Stop #03</span>
+                        <h3 id="modal-title-03">San Nicolas Baywalk</h3>
+                        <div class="destination-location">📍 San Nicolas, Batangas</div>
+                        <p>A breezy lakeside promenade along the shores of Taal Lake offering wide-open views of Taal Volcano, golden-hour strolls, and peaceful waterfront spaces.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="https://sannicolasbatangas.gov.ph/baywalk/" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">BATANGAS <span>ALA EH!</span> — Tourism Guide</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Back to category filters">↑ Filters</a>
+
+</body>
+
+</html>
