@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>District 1 Destinations — Visit Batangas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-lockup">
+                <div class="brand-title">BATANGAS <span>ALA EH!</span></div>
+            </a>
+            <nav aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="district_1.html" class="nav-cta active">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <input type="radio" name="category-filter" id="cat-all" class="filter-radio" checked>
+        <input type="radio" name="category-filter" id="cat-1" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-2" class="filter-radio">
+        <input type="radio" name="category-filter" id="cat-3" class="filter-radio">
+
+        <section class="page-hero">
+            <span class="postmark-badge">DISTRICT 1 DIRECTORY • 7 LOCATIONS</span>
+            <h1>Explore <span class="highlight">District 1</span></h1>
+            <p class="page-hero-lead">
+                Discover Western Batangas across Taal, Lemery, Calatagan, and Calaca—home to Spanish-era basilicas,
+                ancestral mansions, lakeside wakeboarding, and classic Batangas lomi.
+            </p>
+
+            <div class="filter-bar" aria-label="Filter District 1 destinations by category">
+                <label for="cat-all" class="filter-btn">All Spots (7)</label>
+                <label for="cat-1" class="filter-btn">Heritage &amp; Ruins (3)</label>
+                <label for="cat-2" class="filter-btn">Parks &amp; Resorts (2)</label>
+                <label for="cat-3" class="filter-btn">Lomi &amp; Cafés (2)</label>
+            </div>
+        </section>
+
+        <div class="vector-shoreline vector-shoreline--compact" aria-hidden="true">
+            <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+                <path fill="#ffb703" d="M0,150 Q240,80 520,145 T1080,120 T1440,140 L1440,240 L0,240 Z" />
+                <path fill="#ff6b00" d="M0,165 Q360,115 720,165 T1440,135 L1440,240 L0,240 Z" />
+                <path fill="#008751" d="M350,185 L435,95 L465,105 L495,95 L585,185 Z" />
+                <path fill="#00a86b" d="M620,185 Q840,125 1060,185 Z" />
+                <rect x="0" y="180" width="1440" height="35" fill="#00a8e8" />
+                <path class="shoreline-wave" fill="#0095d1"
+                    d="M-80,198 Q80,188 240,198 T560,198 T880,198 T1200,198 T1520,198 L1520,218 L-80,218 Z" />
+                <rect x="0" y="210" width="1440" height="30" fill="#0047ab" />
+            </svg>
+        </div>
+
+        <section id="directory" class="directory-section">
+            <div class="directory-meta">
+                <span class="directory-count">7 DISTRICT 1 DESTINATIONS • CLICK CARD FOR DETAIL VIEW</span>
+                <span class="section-subtitle">TAAL • LEMERY • CALATAGAN • CALACA</span>
+            </div>
+
+            <!-- Group 1: Heritage & Ruins -->
+            <section id="heritage" class="category-group" data-group="1">
+                <div class="category-heading">
+                    <h2>Heritage &amp; Ruins</h2>
+                    <span>03 DESTINATIONS • TAAL HERITAGE TOWN</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-01" class="destination-card destination-card--heritage">
+                        <div class="destination-inner">
+                            <a href="#modal-01" class="destination-media-link" aria-label="View larger preview of Caysasay Ruins">
+                                <img src="images/Caysasay_Ruins.jpg" alt="Caysasay Ruins stone arches in Batangas">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #01</span>
+                                        <span class="destination-tag">Heritage &amp; Ruins</span>
+                                    </div>
+                                    <a href="#modal-01" class="destination-title-link">
+                                        <h3>Caysasay Ruins</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Taal, Batangas</div>
+                                    <p>Historic coral-stone remnants along the Pansipit-Taal corridor linked to the
+                                        centuries-old veneration of Our Lady of Caysasay.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-02" class="destination-card destination-card--heritage">
+                        <div class="destination-inner">
+                            <a href="#modal-02" class="destination-media-link" aria-label="View larger preview of Taal Minor Basilica">
+                                <img src="images/Taal_Basilica.jpg" alt="Minor Basilica of St. Martin of Tours in Taal, Batangas">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #02</span>
+                                        <span class="destination-tag">Heritage &amp; Ruins</span>
+                                    </div>
+                                    <a href="#modal-02" class="destination-title-link">
+                                        <h3>Taal Minor Basilica</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Taal, Batangas</div>
+                                    <p>The Minor Basilica of St. Martin of Tours—renowned as the largest Catholic church
+                                        in Asia, overlooking the heritage town of Taal.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-03" class="destination-card destination-card--heritage">
+                        <div class="destination-inner">
+                            <a href="#modal-03" class="destination-media-link" aria-label="View larger preview of Felipe Agoncillo Ancestral House">
+                                <img src="images/Felipe_agoncillio_ancestral_house.jpg" alt="Felipe Agoncillo Ancestral House in Taal, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #03</span>
+                                        <span class="destination-tag">Heritage &amp; Ruins</span>
+                                    </div>
+                                    <a href="#modal-03" class="destination-title-link">
+                                        <h3>Felipe Agoncillo Ancestral House</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Taal, Batangas</div>
+                                    <p>Preserved 19th-century bahay-na-bato and museum honoring diplomat Felipe Agoncillo
+                                        and Marcela Agoncillo, sewer of the first Philippine flag.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 2: Parks & Resorts -->
+            <section id="parks-resorts" class="category-group" data-group="2">
+                <div class="category-heading">
+                    <h2>Parks &amp; Resorts</h2>
+                    <span>02 DESTINATIONS • LEMERY &amp; CALATAGAN</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-04" class="destination-card destination-card--adventure">
+                        <div class="destination-inner">
+                            <a href="#modal-04" class="destination-media-link" aria-label="View larger preview of Fantasy World">
+                                <img src="images/fantasy-world-image_0.jpg" alt="Fantasy World castle towers in Lemery, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #04</span>
+                                        <span class="destination-tag">Parks &amp; Adventure</span>
+                                    </div>
+                                    <a href="#modal-04" class="destination-title-link">
+                                        <h3>Fantasy World</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Lemery, Batangas</div>
+                                    <p>A fairytale-inspired hilltop castle complex overlooking Taal’s ridges, popular
+                                        for colorful turrets, hanging bridges, and scenic views.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-05" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-05" class="destination-media-link" aria-label="View larger preview of Lago de Oro Calatagan">
+                                <img src="images/Lago_de_oro.jpeg" alt="Lago de Oro wakeboard lagoon and beach resort in Calatagan, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #05</span>
+                                        <span class="destination-tag">Nature &amp; Resorts</span>
+                                    </div>
+                                    <a href="#modal-05" class="destination-title-link">
+                                        <h3>Lago de Oro Calatagan</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Calatagan, Batangas</div>
+                                    <p>A renowned waterfront resort and cable wakeboard park where visitors enjoy
+                                        lagoon watersports, beachfront lounging, and sunsets.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <a class="ext-link" href="https://lago-de-oro.com/" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 3: Lomi & Cafes -->
+            <section id="food" class="category-group" data-group="3">
+                <div class="category-heading">
+                    <h2>Lomi &amp; Cafés</h2>
+                    <span>02 DESTINATIONS • CALACA, TAAL &amp; LEMERY</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-06" class="destination-card destination-card--food">
+                        <div class="destination-inner">
+                            <a href="#modal-06" class="destination-media-link" aria-label="View larger preview of Kape't Balay">
+                                <img src="images/Kapet_balay.jpg" alt="Kape't Balay café exterior and dining area in Calaca, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #06</span>
+                                        <span class="destination-tag">Lomi &amp; Cafés</span>
+                                    </div>
+                                    <a href="#modal-06" class="destination-title-link">
+                                        <h3>Kape’t Balay</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Poblacion 1, Calaca, Batangas</div>
+                                    <p>A warm, homey Batangas café offering indoor and alfresco seating, specialty
+                                        coffees, and comforting Filipino rice meals.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="stop-07" class="destination-card destination-card--food">
+                        <div class="destination-inner">
+                            <a href="#modal-07" class="destination-media-link" aria-label="View larger preview of Esteban's Lomi">
+                                <img src="images/esteban_lomi.jpg" alt="Esteban's Lomi bowl served in Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #07</span>
+                                        <span class="destination-tag">Lomi &amp; Cafés</span>
+                                    </div>
+                                    <a href="#modal-07" class="destination-title-link">
+                                        <h3>Esteban’s Lomi</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Taal / Lemery, Batangas</div>
+                                    <p>A beloved roadside stop for authentic Batangas lomi—rich, thick broth topped
+                                        with classic local meats and savory favorites.</p>
+                                </div>
+                                <div class="destination-footer">
+                                    <span class="destination-links-label">Website &amp; Social Media</span>
+                                    <div class="destination-links">
+                                        <!-- Replace # with official website URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                                        <!-- Replace # with official social media URL -->
+                                        <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <!-- Pure CSS :target Modals -->
+        <div id="modal-01" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-01">
+            <a href="#stop-01" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-01" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Caysasay_Ruins.jpg" alt="Caysasay Ruins stone arches in Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Heritage &amp; Ruins • Stop #01</span>
+                        <h3 id="modal-title-01">Caysasay Ruins</h3>
+                        <div class="destination-location">📍 Taal, Batangas</div>
+                        <p>Historic coral-stone remnants along the Pansipit-Taal corridor linked to the centuries-old veneration of Our Lady of Caysasay and nearby Spanish-era ruins.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-02" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-02">
+            <a href="#stop-02" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-02" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Taal_Basilica.jpg" alt="Minor Basilica of St. Martin of Tours in Taal, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Heritage &amp; Ruins • Stop #02</span>
+                        <h3 id="modal-title-02">Taal Minor Basilica</h3>
+                        <div class="destination-location">📍 Taal, Batangas</div>
+                        <p>The Minor Basilica of St. Martin of Tours—renowned as the largest Catholic church in Asia, towering over the heritage town of Taal with sweeping bell-tower views.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-03" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-03">
+            <a href="#stop-03" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-03" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Felipe_agoncillio_ancestral_house.jpg" alt="Felipe Agoncillo Ancestral House in Taal, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Heritage &amp; Ruins • Stop #03</span>
+                        <h3 id="modal-title-03">Felipe Agoncillo Ancestral House</h3>
+                        <div class="destination-location">📍 Taal, Batangas</div>
+                        <p>Preserved 19th-century bahay-na-bato and museum honoring diplomat Felipe Agoncillo and Marcela Agoncillo, sewer of the first Philippine flag.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-04" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-04">
+            <a href="#stop-04" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-04" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/fantasy-world-image_0.jpg" alt="Fantasy World castle towers in Lemery, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Parks &amp; Adventure • Stop #04</span>
+                        <h3 id="modal-title-04">Fantasy World</h3>
+                        <div class="destination-location">📍 Lemery, Batangas</div>
+                        <p>A fairytale-inspired hilltop castle complex overlooking Taal’s ridges, popular for its colorful turrets, hanging bridge, and panoramic photo spots.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-05" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-05">
+            <a href="#stop-05" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-05" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Lago_de_oro.jpeg" alt="Lago de Oro wakeboard lagoon and beach resort in Calatagan, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Nature &amp; Resorts • Stop #05</span>
+                        <h3 id="modal-title-05">Lago de Oro Calatagan</h3>
+                        <div class="destination-location">📍 Calatagan, Batangas</div>
+                        <p>A renowned waterfront resort and cable wakeboard park where visitors enjoy lagoon watersports, beachfront lounging, and coastal sunsets.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="https://lago-de-oro.com/" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-06" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-06">
+            <a href="#stop-06" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-06" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/Kapet_balay.jpg" alt="Kape't Balay café exterior and dining area in Calaca, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Lomi &amp; Cafés • Stop #06</span>
+                        <h3 id="modal-title-06">Kape’t Balay</h3>
+                        <div class="destination-location">📍 Poblacion 1, Calaca, Batangas</div>
+                        <p>A warm, homey Batangas café offering indoor and alfresco seating, specialty iced and hot coffees, and comforting Filipino rice meals.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-07" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-07">
+            <a href="#stop-07" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-07" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="images/esteban_lomi.jpg" alt="Esteban's Lomi bowl served in Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Lomi &amp; Cafés • Stop #07</span>
+                        <h3 id="modal-title-07">Esteban’s Lomi</h3>
+                        <div class="destination-location">📍 Taal / Lemery, Batangas</div>
+                        <p>A beloved roadside stop for authentic Batangas lomi—rich, thick broth topped with classic local meats and savory Batangas favorites.</p>
+                        <div class="destination-links">
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+                            <a class="ext-link" href="#" target="_blank" rel="noopener noreferrer">📱 Social Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">BATANGAS <span>ALA EH!</span> — Tourism Guide</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="district_1.html">District 1</a>
+                <a href="district_2.html">District 2</a>
+                <a href="district_3.html">District 3</a>
+                <a href="district_4.html">District 4</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" aria-label="Back to category filters">↑ Filters</a>
+
+</body>
+
+</html>
