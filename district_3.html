@@ -11,6 +11,28 @@
         href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <style>
+        .filter-radio {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        #cat-1:checked ~ .directory-section .category-group:not([data-group="1"]),
+        #cat-2:checked ~ .directory-section .category-group:not([data-group="2"]),
+        #cat-3:checked ~ .directory-section .category-group:not([data-group="3"]),
+        #cat-4:checked ~ .directory-section .category-group:not([data-group="4"]) {
+            display: none;
+        }
+
+        .category-group[data-group="3"] .destination-tag {
+            background: #00a8e8;
+        }
+
+        .category-group[data-group="4"] .destination-tag {
+            background: #ff6b00;
+        }
+    </style>
 </head>
 
 <body id="top">
@@ -41,10 +63,8 @@
             <span class="postmark-badge">DISTRICT 3 DIRECTORY • 7 LOCATIONS</span>
             <h1>Explore <span class="highlight">District 3</span></h1>
             <p class="page-hero-lead">
-                Journey through Northern and Taal-lakeside Batangas in Alitagtag, Tanauan, San Nicolas, Laurel, and
-                Santo Tomas—featuring
-                volcano-facing boardwalks, cave chapels, national pilgrimage shrines, heritage sites, and a lakeside
-                theme park.
+                Journey through Northern and Taal-lakeside Batangas in Alitagtag, Tanauan, San Nicolas, Laurel, and Santo Tomas—featuring
+                volcano-facing boardwalks, cave chapels, national pilgrimage shrines, heritage sites, and a lakeside theme park.
             </p>
 
             <div class="filter-bar" aria-label="Filter District 3 destinations by category">
@@ -183,6 +203,28 @@
                             </div>
                         </div>
                     </article>
+
+                    <article id="stop-03" class="destination-card destination-card--shrines">
+                        <div class="destination-inner">
+                            <a href="#modal-03" class="destination-media-link" aria-label="View larger preview of Invención de la Santa Cruz Parish">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhSS28dY02ZsOo0tdbq49LrZSHU7baRfmIdteCjQ3VlLtHY1BiR21HHF6l&s=10" alt="Invención de la Santa Cruz Parish in Alitagtag, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #03</span>
+                                        <span class="destination-tag">Shrines &amp; Faith</span>
+                                    </div>
+                                    <a href="#modal-03" class="destination-title-link">
+                                        <h3>Invención de la Santa Cruz Parish</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Alitagtag, Batangas</div>
+                                    <p>Invención de la Santa Cruz or "Invention of the Holy Cross". In Alitagtag, Batangas, it refers to the Parish Church of the Invention of the Holy Cross, the town's main Catholic parish dedicated to the Mahal na Poong Santa Cruz (Holy Cross of Alitagtag).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </section>
 
@@ -196,10 +238,8 @@
                 <div class="destination-grid">
                     <article id="stop-04" class="destination-card destination-card--nature">
                         <div class="destination-inner">
-                            <a href="#modal-04" class="destination-media-link"
-                                aria-label="View larger preview of San Nicolas Baywalk">
-                                <img src="images/San-Nicholas_baywalk.jpg"
-                                    alt="San Nicolas Baywalk overlooking Taal Lake" loading="lazy">
+                            <a href="#modal-04" class="destination-media-link" aria-label="View larger preview of San Nicolas Baywalk">
+                                <img src="images/San-Nicholas_baywalk.jpg" alt="San Nicolas Baywalk overlooking Taal Lake" loading="lazy">
                                 <span class="media-zoom-hint">Click Card View</span>
                             </a>
                             <div class="destination-body">
@@ -352,6 +392,92 @@
                             </div>
                         </div>
                     </article>
+
+                    <article id="stop-05" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-05" class="destination-media-link" aria-label="View larger preview of Bañadero Baywalk">
+                                <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sk8ZaWthP6s3EUyrzCv_Hbzh5ZIwQLfC6ZEMogPa2tViiIpGrS4FoKXi36fKayf5ymXuZoSh6y7dgAXqs4G9MzPGbEyOKSaBFLaA9WHykLqSrAid7ajKYgAzFUNoCf5qc2mH11=s1360-w1360-h1020-rw" alt="Bañadero Baywalk along Taal Lake" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #05</span>
+                                        <span class="destination-tag">Lakeside &amp; Nature</span>
+                                    </div>
+                                    <a href="#modal-05" class="destination-title-link">
+                                        <h3>Bañadero Baywalk</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Barangay Bañadero, Tanauan City, Batangas</div>
+                                    <p>Bañadero Baywalk is a free public waterfront promenade and open-air food spot along the shores of Taal Lake in Barangay Bañadero, Tanauan City, Batangas. It is known for water-level views of Taal Volcano, sunset watching, jogging or cycling along the lakeside road, and casual street food and coffee stalls.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 3: Parks & Attractions -->
+            <section id="attractions" class="category-group" data-group="3">
+                <div class="category-heading">
+                    <h2>Parks &amp; Attractions</h2>
+                    <span>01 DESTINATION • TANAUAN</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-06" class="destination-card destination-card--nature">
+                        <div class="destination-inner">
+                            <a href="#modal-06" class="destination-media-link" aria-label="View larger preview of J Castles">
+                                <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfMUKBWLJzDD3uFA_DeN2nIt1SBxtFjrm4oRPf9umq-QzH_G1dHIICX9ldpLfD3b6v3wE-X6EdEC513T4VPUnUZU1cr2YeFuS2gcsU-MyG5dlOFRJJickX4luPon2pxCatOJsBTDQ=s1360-w1360-h1020-rw" alt="J Castles theme park overlooking Taal Lake" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #06</span>
+                                        <span class="destination-tag">Parks &amp; Attractions</span>
+                                    </div>
+                                    <a href="#modal-06" class="destination-title-link">
+                                        <h3>J Castles</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Purok 7, Barangay Gonzales, Tanauan City, Batangas</div>
+                                    <p>J Castles is an immersive theme park located in Purok 7, Barangay Gonzales, Tanauan City, Batangas, overlooking Taal Lake. Part of a larger integrated resort complex, it opened on May 1, 2024, and features interactive digital installations, rides, and outdoor play zones.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Group 4: Heritage & Ruins -->
+            <section id="heritage" class="category-group" data-group="4">
+                <div class="category-heading">
+                    <h2>Heritage &amp; Ruins</h2>
+                    <span>01 DESTINATION • TANAUAN</span>
+                </div>
+
+                <div class="destination-grid">
+                    <article id="stop-07" class="destination-card destination-card--shrines">
+                        <div class="destination-inner">
+                            <a href="#modal-07" class="destination-media-link" aria-label="View larger preview of Apolinario Mabini Shrine">
+                                <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjYpIpY3pCrchC2R8Tt4d8qnVxPtT5rAGFgZGTgAONt62VTiaiJGfvy43SZ28KEJT2W0LF1OKvGCDS_1difhZbBzgjqa6glcxVon5GONFv2m6dF0w2RZIEZwio2ChByGmQNv2gXA=s1360-w1360-h1020-rw" alt="Apolinario Mabini Shrine in Tanauan City, Batangas" loading="lazy">
+                                <span class="media-zoom-hint">Click Card View</span>
+                            </a>
+                            <div class="destination-body">
+                                <div>
+                                    <div class="destination-top">
+                                        <span class="destination-num">STOP #07</span>
+                                        <span class="destination-tag">Heritage &amp; Ruins</span>
+                                    </div>
+                                    <a href="#modal-07" class="destination-title-link">
+                                        <h3>Apolinario Mabini Shrine</h3>
+                                    </a>
+                                    <div class="destination-location">📍 Barangay Talaga, Tanauan City, Batangas</div>
+                                    <p>The Mabini Shrine or "Museo ni Apolinario Mabini" is a Level I National Shrine in Barangay Talaga, Tanauan City, Batangas, dedicated to Filipino statesman and revolutionary leader Apolinario Mabini. It marks his birthplace and serves as a museum and memorial managed by the National Historical Commission of the Philippines (NHCP).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </section>
         </section>
@@ -408,21 +534,12 @@
             <div class="modal-card">
                 <div class="modal-inner">
                     <a href="#stop-03" class="modal-close" aria-label="Close">×</a>
-                    <div class="modal-photo"><img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhSS28dY02ZsOo0tdbq49LrZSHU7baRfmIdteCjQ3VlLtHY1BiR21HHF6l&s=10"
-                            alt="Invención de la Santa Cruz Parish in Alitagtag, Batangas"></div>
+                    <div class="modal-photo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhSS28dY02ZsOo0tdbq49LrZSHU7baRfmIdteCjQ3VlLtHY1BiR21HHF6l&s=10" alt="Invención de la Santa Cruz Parish in Alitagtag, Batangas"></div>
                     <div class="modal-info">
                         <span class="destination-tag">Shrines &amp; Faith • Stop #03</span>
                         <h3 id="modal-title-03">Invención de la Santa Cruz Parish</h3>
                         <div class="destination-location">📍 Alitagtag, Batangas</div>
-                        <p>Invención de la Santa Cruz or "Invention of the Holy Cross". In Alitagtag, Batangas, it
-                            refers to the Parish Church of the Invention of the Holy Cross, the town's main Catholic
-                            parish dedicated to the Mahal na Poong Santa Cruz (Holy Cross of Alitagtag).</p>
-                        <div class="destination-links">
-                            <a class="ext-link"
-                                href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhSS28dY02ZsOo0tdbq49LrZSHU7baRfmIdteCjQ3VlLtHY1BiR21HHF6l&amp;s=10"
-                                target="_blank" rel="noopener noreferrer">🔗 Source</a>
-                        </div>
+                        <p>Invención de la Santa Cruz or "Invention of the Holy Cross". In Alitagtag, Batangas, it refers to the Parish Church of the Invention of the Holy Cross, the town's main Catholic parish dedicated to the Mahal na Poong Santa Cruz (Holy Cross of Alitagtag).</p>
                     </div>
                 </div>
             </div>
@@ -433,8 +550,7 @@
             <div class="modal-card">
                 <div class="modal-inner">
                     <a href="#stop-04" class="modal-close" aria-label="Close">×</a>
-                    <div class="modal-photo"><img src="images/San-Nicholas_baywalk.jpg"
-                            alt="San Nicolas Baywalk overlooking Taal Lake"></div>
+                    <div class="modal-photo"><img src="images/San-Nicholas_baywalk.jpg" alt="San Nicolas Baywalk overlooking Taal Lake"></div>
                     <div class="modal-info">
                         <span class="destination-tag">Lakeside &amp; Nature • Stop #04</span>
                         <h3 id="modal-title-04">San Nicolas Baywalk</h3>
@@ -523,6 +639,54 @@
                                 href="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjYpIpY3pCrchC2R8Tt4d8qnVxPtT5rAGFgZGTgAONt62VTiaiJGfvy43SZ28KEJT2W0LF1OKvGCDS_1difhZbBzgjqa6glcxVon5GONFv2m6dF0w2RZIEZwio2ChByGmQNv2gXA=s1360-w1360-h1020-rw"
                                 target="_blank" rel="noopener noreferrer">🔗 Source</a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-05" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-05">
+            <a href="#stop-05" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-05" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sk8ZaWthP6s3EUyrzCv_Hbzh5ZIwQLfC6ZEMogPa2tViiIpGrS4FoKXi36fKayf5ymXuZoSh6y7dgAXqs4G9MzPGbEyOKSaBFLaA9WHykLqSrAid7ajKYgAzFUNoCf5qc2mH11=s1360-w1360-h1020-rw" alt="Bañadero Baywalk along Taal Lake"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Lakeside &amp; Nature • Stop #05</span>
+                        <h3 id="modal-title-05">Bañadero Baywalk</h3>
+                        <div class="destination-location">📍 Barangay Bañadero, Tanauan City, Batangas</div>
+                        <p>Bañadero Baywalk is a free public waterfront promenade and open-air food spot along the shores of Taal Lake in Barangay Bañadero, Tanauan City, Batangas. It is known for water-level views of Taal Volcano, sunset watching, jogging or cycling along the lakeside road, and casual street food and coffee stalls.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-06" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-06">
+            <a href="#stop-06" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-06" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfMUKBWLJzDD3uFA_DeN2nIt1SBxtFjrm4oRPf9umq-QzH_G1dHIICX9ldpLfD3b6v3wE-X6EdEC513T4VPUnUZU1cr2YeFuS2gcsU-MyG5dlOFRJJickX4luPon2pxCatOJsBTDQ=s1360-w1360-h1020-rw" alt="J Castles theme park overlooking Taal Lake"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Parks &amp; Attractions • Stop #06</span>
+                        <h3 id="modal-title-06">J Castles</h3>
+                        <div class="destination-location">📍 Purok 7, Barangay Gonzales, Tanauan City, Batangas</div>
+                        <p>J Castles is an immersive theme park located in Purok 7, Barangay Gonzales, Tanauan City, Batangas, overlooking Taal Lake. Part of a larger integrated resort complex, it opened on May 1, 2024, and features interactive digital installations, rides, and outdoor play zones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-07" class="spot-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-07">
+            <a href="#stop-07" class="modal-backdrop" aria-label="Close detail view"></a>
+            <div class="modal-card">
+                <div class="modal-inner">
+                    <a href="#stop-07" class="modal-close" aria-label="Close">×</a>
+                    <div class="modal-photo"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjYpIpY3pCrchC2R8Tt4d8qnVxPtT5rAGFgZGTgAONt62VTiaiJGfvy43SZ28KEJT2W0LF1OKvGCDS_1difhZbBzgjqa6glcxVon5GONFv2m6dF0w2RZIEZwio2ChByGmQNv2gXA=s1360-w1360-h1020-rw" alt="Apolinario Mabini Shrine in Tanauan City, Batangas"></div>
+                    <div class="modal-info">
+                        <span class="destination-tag">Heritage &amp; Ruins • Stop #07</span>
+                        <h3 id="modal-title-07">Apolinario Mabini Shrine</h3>
+                        <div class="destination-location">📍 Barangay Talaga, Tanauan City, Batangas</div>
+                        <p>The Mabini Shrine or "Museo ni Apolinario Mabini" is a Level I National Shrine in Barangay Talaga, Tanauan City, Batangas, dedicated to Filipino statesman and revolutionary leader Apolinario Mabini. It marks his birthplace and serves as a museum and memorial managed by the National Historical Commission of the Philippines (NHCP).</p>
                     </div>
                 </div>
             </div>
