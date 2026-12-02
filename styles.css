@@ -71,6 +71,18 @@ header:not(.site-header) {
     text-decoration: none;
 }
 
+.brand-logo {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 50%;
+    padding: 2px;
+    border: 1.5px solid rgba(0, 71, 171, 0.16);
+    box-shadow: 0 3px 10px rgba(10, 37, 64, 0.08);
+    flex-shrink: 0;
+}
+
 .brand-title {
     font-family: 'Fredoka', sans-serif;
     font-size: 1.5rem;
@@ -119,6 +131,24 @@ nav a.active {
 .hero {
     position: relative;
     width: 100%;
+    overflow: hidden;
+}
+
+/* Yamang Batangan subtle sunburst & palm motif over hero */
+.hero::after {
+    content: "";
+    position: absolute;
+    right: -40px;
+    bottom: 2rem;
+    width: 460px;
+    height: 460px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Ccircle cx='120' cy='110' r='34' fill='%23ffb703' fill-opacity='0.22'/%3E%3Cpath d='M120 42v20M120 158v20M52 110h20M168 110h20M72 62l14 14M154 144l14 14M168 62l-14 14M86 144l-14 14' stroke='%23ff6b00' stroke-width='5' stroke-opacity='0.24'/%3E%3Cpath d='M25 185 Q75 155 125 182 T225 178' stroke='%2300a8e8' stroke-width='6' stroke-opacity='0.22'/%3E%3Cpath d='M45 198 Q95 172 145 196 T230 192' stroke='%230047ab' stroke-width='5' stroke-opacity='0.2'/%3E%3Cpath d='M175 145 Q195 110 220 105 M175 145 Q200 128 222 135 M175 145 Q185 115 195 92' stroke='%23008751' stroke-width='4' stroke-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.75;
+    animation: waveDrift 14s ease-in-out infinite alternate;
 }
 
 .hero-bg {
@@ -395,7 +425,11 @@ nav a.active {
 
 /* Postcard Itinerary Section */
 .destinations-section {
-    background: var(--batangas-blue);
+    position: relative;
+    background-color: var(--batangas-blue);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.065' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 65 Q55 45 95 65 T175 65 T255 65 T315 65'/%3E%3Cpath d='M15 80 Q55 60 95 80 T175 80 T255 80' stroke='%2300a8e8' stroke-opacity='0.12'/%3E%3Cpath d='M220 140 c18-16 40-16 54 0 c-14 14-36 14-54 0 z M274 140 l14-9 v18 z' fill='%23ffffff' fill-opacity='0.04'/%3E%3Ccircle cx='70' cy='180' r='16' stroke='%23ffb703' stroke-opacity='0.11'/%3E%3Cpath d='M70 152v8M70 200v8M42 180h8M90 180h8M50 160l6 6M84 194l6 6M90 160l-6 6M56 194l-6 6' stroke='%23ffb703' stroke-opacity='0.1'/%3E%3Cpath d='M155 260 v-22 h14 v-12 c0-10 16-10 16 0 v12 h14 v22 z M177 206 v10 M172 211 h10'/%3E%3Cpath d='M265 280 Q280 250 305 245 M265 280 Q285 262 308 268 M265 280 Q272 248 282 232' stroke='%2300a86b' stroke-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E");
+    background-attachment: fixed;
+    background-size: 320px 320px;
     color: #fff;
     padding: 4rem 6% 5.5rem;
     scroll-margin-top: 5rem;
@@ -508,7 +542,7 @@ nav a.active {
 
 .postcard-content::after,
 .destination-body::after {
-    content: "VISIT\A BATANGAS";
+    content: "YAMANG\A BATANGAN";
     white-space: pre;
     position: absolute;
     right: -0.35rem;
@@ -534,6 +568,54 @@ nav a.active {
     pointer-events: none;
     z-index: 0;
     transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* Yamang Batangan themed corner SVG watermarks on cards */
+.postcard-content::before,
+.destination-body::before {
+    content: "";
+    position: absolute;
+    right: -0.5rem;
+    bottom: -0.5rem;
+    width: 120px;
+    height: 120px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom right;
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.postcard-content::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Ccircle cx='78' cy='42' r='16' fill='%23ffb703'/%3E%3Cpath d='M78 16v8M78 60v8M52 42h8M96 42h8M59 23l6 6M91 55l6 6M97 23l-6 6M65 55l-6 6' stroke='%23ff6b00' stroke-width='3'/%3E%3Cpath d='M18 92 Q45 74 72 90 T115 86' stroke='%230047ab' stroke-width='4'/%3E%3Cpath d='M28 104 Q55 88 82 102 T116 98' stroke='%2300a8e8' stroke-width='4'/%3E%3Cpath d='M92 84 Q100 60 116 56 M92 84 Q106 70 118 74' stroke='%23008751' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.destination-card--heritage .destination-body::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='65' cy='42' r='18' fill='%23ff6b00'/%3E%3Cpath d='M32 96 v-28 h14 v-14 c0-12 38-12 38 0 v14 h14 v28 z' fill='%230047ab'/%3E%3Cpath d='M65 22 v16 M59 29 h12' stroke='%230047ab' stroke-width='3.5'/%3E%3Cpath d='M56 96 v-18 c0-6 18-6 18 0 v18' fill='%23ffb703'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.destination-card--shrines .destination-body::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Ccircle cx='66' cy='48' r='22' fill='%23ffb703'/%3E%3Cpath d='M66 18 v10 M40 36 l8 6 M92 36 l-8 6 M34 56 h10 M88 56 h10' stroke='%23ff6b00' stroke-width='3.5'/%3E%3Cpath d='M66 30 v44 M50 48 h32' stroke='%230047ab' stroke-width='6'/%3E%3Cpath d='M28 96 Q66 78 106 96' stroke='%23008751' stroke-width='5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.destination-card--nature .destination-body::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M36 52 c16-14 34-14 48 0 c-14 12-32 12-48 0 z M84 52 l14-9 v18 z' fill='%230047ab'/%3E%3Cpath d='M16 82 Q44 64 72 82 T112 78' stroke='%2300a8e8' stroke-width='6'/%3E%3Cpath d='M22 96 Q50 80 78 96 T114 92' stroke='%230047ab' stroke-width='5'/%3E%3Cpath d='M88 32 Q98 16 112 14 M88 32 Q102 22 114 26' stroke='%23008751' stroke-width='3.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.destination-card--adventure .destination-body::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='82' cy='34' r='14' fill='%23ffb703'/%3E%3Cpath d='M18 96 L48 48 L64 64 L82 44 L110 96 Z' fill='%23008751'/%3E%3Cpath d='M86 64 Q98 42 114 38 M86 64 Q102 52 116 56 M86 64 Q92 44 100 30' stroke='%23008751' stroke-width='3.5'/%3E%3Cpath d='M16 102 Q54 90 112 100' stroke='%2300a8e8' stroke-width='4'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.destination-card--food .destination-body::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M36 96 L44 58 h26 l8 38 Z' fill='%23ff6b00'/%3E%3Cpath d='M42 70 h30 M40 82 h34' stroke='%23ffb703' stroke-width='3'/%3E%3Cpath d='M82 94 Q88 64 106 42' stroke='%23008751' stroke-width='3.5'/%3E%3Cellipse cx='92' cy='62' rx='5' ry='3' transform='rotate(-35 92 62)' fill='%23ffb703'/%3E%3Cellipse cx='98' cy='52' rx='5' ry='3' transform='rotate(-35 98 52)' fill='%23ffb703'/%3E%3Cellipse cx='86' cy='72' rx='5' ry='3' transform='rotate(-35 86 72)' fill='%23ffb703'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.airmail-postcard:hover .postcard-content::before,
+.destination-card:hover .destination-body::before {
+    opacity: 0.16;
+    transform: translate(-3px, -3px) scale(1.06);
 }
 
 .airmail-postcard:hover .postcard-content::after,
@@ -745,9 +827,31 @@ nav a.active {
 }
 
 .page-hero {
+    position: relative;
     max-width: 1280px;
     margin: 0 auto;
     padding: 2.5rem 6% 4rem;
+    overflow: hidden;
+}
+
+.page-hero>* {
+    position: relative;
+    z-index: 1;
+}
+
+.page-hero::before {
+    content: "";
+    position: absolute;
+    right: 2%;
+    top: 0.5rem;
+    width: 320px;
+    height: 240px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 200'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='145' cy='68' r='26' fill='%23ffb703' fill-opacity='0.22'/%3E%3Cpath d='M145 26v12M106 46l8 8M184 46l-8 8M98 76h12M180 76h12' stroke='%23ff6b00' stroke-width='4' stroke-opacity='0.24'/%3E%3Cpath d='M105 130 v-30 h14 v-14 c0-12 42-12 42 0 v14 h14 v30 z' fill='%230047ab' fill-opacity='0.14'/%3E%3Cpath d='M145 48 v16 M139 55 h12' stroke='%230047ab' stroke-width='3' stroke-opacity='0.22'/%3E%3Cpath d='M30 148 Q95 110 165 142 T250 132' stroke='%23008751' stroke-width='6' stroke-opacity='0.18'/%3E%3Cpath d='M25 168 Q85 150 145 168 T250 164' stroke='%2300a8e8' stroke-width='5' stroke-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right center;
+    pointer-events: none;
+    z-index: 0;
 }
 
 .page-hero-lead {
@@ -826,7 +930,11 @@ nav a.active {
 }
 
 .directory-section {
-    background: var(--batangas-blue);
+    position: relative;
+    background-color: var(--batangas-blue);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.065' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 65 Q55 45 95 65 T175 65 T255 65 T315 65'/%3E%3Cpath d='M15 80 Q55 60 95 80 T175 80 T255 80' stroke='%2300a8e8' stroke-opacity='0.12'/%3E%3Cpath d='M220 140 c18-16 40-16 54 0 c-14 14-36 14-54 0 z M274 140 l14-9 v18 z' fill='%23ffffff' fill-opacity='0.04'/%3E%3Ccircle cx='70' cy='180' r='16' stroke='%23ffb703' stroke-opacity='0.11'/%3E%3Cpath d='M70 152v8M70 200v8M42 180h8M90 180h8M50 160l6 6M84 194l6 6M90 160l-6 6M56 194l-6 6' stroke='%23ffb703' stroke-opacity='0.1'/%3E%3Cpath d='M155 260 v-22 h14 v-12 c0-10 16-10 16 0 v12 h14 v22 z M177 206 v10 M172 211 h10'/%3E%3Cpath d='M265 280 Q280 250 305 245 M265 280 Q285 262 308 268 M265 280 Q272 248 282 232' stroke='%2300a86b' stroke-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E");
+    background-attachment: fixed;
+    background-size: 320px 320px;
     color: #fff;
     padding: 3.5rem 6% 5.5rem;
 }
@@ -1263,9 +1371,25 @@ nav a.active {
 
 /* Footer */
 .site-footer {
-    background: var(--ink-navy);
+    position: relative;
+    overflow: hidden;
+    background-color: var(--ink-navy);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='140' viewBox='0 0 420 140'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M0 95 Q55 75 110 95 T220 95 T330 95 T420 95' stroke='%2300a8e8' stroke-opacity='0.12' stroke-width='3'/%3E%3Cpath d='M0 112 Q55 94 110 112 T220 112 T330 112 T420 112' stroke='%23ffffff' stroke-opacity='0.06' stroke-width='2.5'/%3E%3Ccircle cx='355' cy='48' r='16' stroke='%23ffb703' stroke-opacity='0.12' stroke-width='2.5'/%3E%3Cpath d='M355 24v6M355 66v6M331 48h6M373 48h6' stroke='%23ff6b00' stroke-opacity='0.12' stroke-width='2.5'/%3E%3Cpath d='M180 78 Q192 52 212 46 M180 78 Q196 60 214 64' stroke='%2300a86b' stroke-opacity='0.14' stroke-width='2.5'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 420px 140px;
     color: rgba(255, 255, 255, 0.86);
-    padding: 2.5rem 6%;
+    padding: 3.2rem 6% 2.5rem;
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 14px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 28' preserveAspectRatio='none'%3E%3Cpath fill='%2300a8e8' fill-opacity='0.45' d='M0,14 Q150,0 300,14 T600,14 T900,14 T1200,14 L1200,0 L0,0 Z'/%3E%3Cpath fill='%23ffb703' fill-opacity='0.65' d='M0,6 Q150,18 300,6 T600,6 T900,6 T1200,6 L1200,0 L0,0 Z'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    pointer-events: none;
 }
 
 .footer-inner {
@@ -1279,9 +1403,22 @@ nav a.active {
 }
 
 .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
     font-family: 'Fredoka', sans-serif;
     font-size: 1.2rem;
     color: #fff;
+}
+
+.footer-logo {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 50%;
+    padding: 2px;
+    flex-shrink: 0;
 }
 
 .footer-brand span {
@@ -1356,35 +1493,9 @@ nav a.active {
 
     .airmail-postcard,
     .route-card,
-    .destination-card {
-        animation: fadeUp linear both;
-        animation-timeline: view();
-        animation-range: entry 0% cover 22%;
-    }
-}
-
-/* Respect Reduced Motion Preferences */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
-}
-
-
-/* Scroll-Driven Reveals (progressive enhancement in pure CSS) */
-@supports (animation-timeline: view()) {
-
-    .airmail-postcard,
-    .route-card,
-    .destination-card {
+    .destination-card,
+    .category-heading,
+    .section-header {
         animation: fadeUp linear both;
         animation-timeline: view();
         animation-range: entry 0% cover 22%;
